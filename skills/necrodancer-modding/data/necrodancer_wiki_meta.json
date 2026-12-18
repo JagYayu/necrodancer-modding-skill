@@ -1,0 +1,2707 @@
+{
+  "schema": "necrodancer-wiki-dictionary-v1",
+  "siteName": "Crypt of the NecroDancer Wiki",
+  "generator": "MediaWiki 1.47.1",
+  "source": "https://necrodancer.miraheze.org/",
+  "api": "https://necrodancer.miraheze.org/w/api.php",
+  "aboutPage": "https://necrodancer.miraheze.org/wiki/NecroDancer_Wiki:About",
+  "fetchedAt": "2026-12-17T21:11:15+00:00",
+  "serverTime": "2026-12-17T21:11:17Z",
+  "snapshotDate": "2026-12-18",
+  "namespaces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    10,
+    11,
+    14,
+    828,
+    3000,
+    3002
+  ],
+  "pagesListed": 2283,
+  "pagesFetched": 2283,
+  "fetchErrors": [],
+  "emptyTextPages": [
+    "Category:Administrative Categories",
+    "Category:Formatting Templates",
+    "Category:Item Slots",
+    "Category:Reloadable Weapons",
+    "Category:Zones",
+    "File:Amplified DLC Icon.png",
+    "File:Amplified DLC Off Icon.png",
+    "File:Beastmaster Icon.png",
+    "File:Beat Bars HUD.png",
+    "File:Being Hit Tutorial.png",
+    "File:Bestiary Aria.png",
+    "File:Bestiary Bard.png",
+    "File:Bestiary Bolt.png",
+    "File:Bestiary Cadence.png",
+    "File:Bestiary Chaunter.png",
+    "File:Bestiary Coda.png",
+    "File:Bestiary Diamond.png",
+    "File:Bestiary Dorian.png",
+    "File:Bestiary Dove.png",
+    "File:Bestiary Eli.png",
+    "File:Bestiary Klarinetta.png",
+    "File:Bestiary Mary.png",
+    "File:Bestiary Melody.png",
+    "File:Bestiary Miku.png",
+    "File:Bestiary Monk.png",
+    "File:Bestiary Nocturna.png",
+    "File:Bestiary Reaper.png",
+    "File:Bestiary Suzu.png",
+    "File:Bestiary Tempo.png",
+    "File:Boss Floor Tutorial.png",
+    "File:CharSkins Icon.png",
+    "File:CharSkins Off Icon.png",
+    "File:Coral Riff Boss Screen.png",
+    "File:Coral Riff Icon.png",
+    "File:Coupon Icon.png",
+    "File:Crate Gargoyle Icon.png",
+    "File:Crate Icon.png",
+    "File:Crate Mimic Icon.png",
+    "File:Crimson Dagger Icon.png",
+    "File:Crossbow Icon.png",
+    "File:Crown of Greed Icon.png",
+    "File:Crown of Teleportation Icon.png",
+    "File:Crown of Thorns Icon.png",
+    "File:CryptArena Icon.png",
+    "File:CryptArena Off Icon.png",
+    "File:Crystal Armored Skeleton Icon.png",
+    "File:Crystal Shovel Icon.png",
+    "File:Crystal Skeleton Icon.png",
+    "File:Crystal Skeleton Knight Icon.png",
+    "File:Cursed Double Heart Container Icon.png",
+    "File:Cursed Heart Container Icon.png",
+    "File:Cursed Potion Icon.png",
+    "File:Cursed Wraith Icon.png",
+    "File:Cutlass Icon.png",
+    "File:Dagger Icon.png",
+    "File:Dagger of Frost Icon.png",
+    "File:Dagger of Phasing Icon.png",
+    "File:Dark Golem Icon.png",
+    "File:Dark Minotaur Icon.png",
+    "File:Dark Nightmare Icon.png",
+    "File:Dash Spell Icon.png",
+    "File:Dead Ringer Boss Screen.png",
+    "File:Dead Ringer Icon.png",
+    "File:Death Metal Boss Screen.png",
+    "File:Death Metal Icon.png",
+    "File:Deep Blues Boss Screen.png",
+    "File:Descend Scroll Icon.png",
+    "File:Diamond (Currency) Icon.png",
+    "File:Diamond Dealer Icon.png",
+    "File:Dice Trap Icon.png",
+    "File:Door Icon.png",
+    "File:Doppelganger Icon.png",
+    "File:Dorian Icon.png",
+    "File:Dorian's Plate Armor Icon.png",
+    "File:Double Heart Container Icon.png",
+    "File:Dove Familiar (Follower) Icon.png",
+    "File:Dove Familiar Icon.png",
+    "File:Dove Icon.png",
+    "File:Drumstick Icon.png",
+    "File:Dungeon Master Icon.png",
+    "File:DynChar Icon.png",
+    "File:Earth Dragon Icon.png",
+    "File:Earth Spell Icon.png",
+    "File:Earth Tome Icon.png",
+    "File:Earthquake Scroll Icon.png",
+    "File:Editor Icon.png",
+    "File:Electric Dagger Icon.png",
+    "File:Electric Orb Icon.png",
+    "File:Electric Spring Onion Icon.png",
+    "File:Electric Zombie Icon.png",
+    "File:Eli's Hand Icon.png",
+    "File:Empty Double Heart Container Icon.png",
+    "File:Empty Heart Container Icon.png",
+    "File:Enchant Leek Scroll Icon.png",
+    "File:Enchant Weapon Scroll Icon.png",
+    "File:Equipments HUD.png",
+    "File:Exit Room Tutorial.png",
+    "File:Exploding Mushroom Icon.png",
+    "File:Explorers Boots Icon.png",
+    "File:FAKE Cover.jpg",
+    "File:Fangs Icon.png",
+    "File:Fear Scroll Icon.png",
+    "File:Fire Beetle Icon.png",
+    "File:Fire Cauldron Icon.png",
+    "File:Fire Cauldron Mimic Icon.png",
+    "File:Fire Elemental Icon.png",
+    "File:Fire Slime Icon.png",
+    "File:Fireball Dash Icon.png",
+    "File:Fireball Scroll Icon.png",
+    "File:Fireball Spell Icon.png",
+    "File:Fireball Tome Icon.png",
+    "File:Flail Icon.png",
+    "File:Floor Pulse Down Warning Big.png",
+    "File:Floor Pulse Down Warning Small.png",
+    "File:Floor Pulse Down.png",
+    "File:Floor Pulse Warning Big.png",
+    "File:Floor Pulse Warning Small.png",
+    "File:Floor Pulse.png",
+    "File:Flower Icon.png",
+    "File:Food Shop Travel Rune Icon.png",
+    "File:Food Shopkeeper Icon.png",
+    "File:Fortissimole Boss Screen.png",
+    "File:Fortissimole Icon.png",
+    "File:Frankensteinway Boss Screen.png",
+    "File:Frankensteinway Icon.png",
+    "File:Frankensteinway Prop Icon.png",
+    "File:Freeze Enemies Scroll Icon.png",
+    "File:Freeze Enemies Spell Icon.png",
+    "File:Freeze Tome Icon.png",
+    "File:Frost Charm Icon.png",
+    "File:Frost Trident Icon.png",
+    "File:Ghast Icon.png",
+    "File:Ghost Icon.png",
+    "File:Ghoul Icon.png",
+    "File:Gigantism Scroll Icon.png",
+    "File:Glass Armor Icon.png",
+    "File:Glass Axe Icon.png",
+    "File:Glass Bow Icon.png",
+    "File:Glass Broadsword Icon.png",
+    "File:Glass Cat Icon.png",
+    "File:Glass Crossbow Icon.png",
+    "File:Glass Cutlass Icon.png",
+    "File:Glass Dagger Icon.png",
+    "File:Glass Flail Icon.png",
+    "File:Glass Harp Icon.png",
+    "File:Glass Jaw Icon.png",
+    "File:Glass Key Icon.png",
+    "File:Glass Longsword Icon.png",
+    "File:Glass Rapier Icon.png",
+    "File:Glass Shard (Shovel) Icon.png",
+    "File:Glass Shard (Weapon) Icon.png",
+    "File:Glass Shop Travel Rune Icon.png",
+    "File:Glass Shopkeeper Icon.png",
+    "File:Glass Shovel Icon.png",
+    "File:Glass Slippers Icon.png",
+    "File:Glass Spear Icon.png",
+    "File:Glass Staff Icon.png",
+    "File:Glass Torch Icon.png",
+    "File:Glass Trident Icon.png",
+    "File:Glass Warhammer Icon.png",
+    "File:Glass Whip Icon.png",
+    "File:Gluttony Charm Icon.png",
+    "File:Goblin Bomber Icon.png",
+    "File:Goblin Sentry Icon.png",
+    "File:Gold Bell Icon.png",
+    "File:Gold Electric Mage Icon.png",
+    "File:Gold Electric Orb Icon.png",
+    "File:Gold Gorgon Icon.png",
+    "File:Gold Gorgon Statue Icon.png",
+    "File:Gold Metrognome Icon.png",
+    "File:Golden Axe Icon.png",
+    "File:Golden Bow Icon.png",
+    "File:Golden Broadsword Icon.png",
+    "File:Golden Cat Icon.png",
+    "File:Golden Crossbow Icon.png",
+    "File:Golden Cutlass Icon.png",
+    "File:Golden Dagger Icon.png",
+    "File:Golden Flail Icon.png",
+    "File:Golden Harp Icon.png",
+    "File:Golden Key Icon.png",
+    "File:Golden Longsword Icon.png",
+    "File:Golden Lute (Weapon) Icon.png",
+    "File:Golden Rapier Icon.png",
+    "File:Golden Spear Icon.png",
+    "File:Golden Staff Icon.png",
+    "File:Golden Trident Icon.png",
+    "File:Golden Warhammer Icon.png",
+    "File:Golden Whip Icon.png",
+    "File:Gong Icon.png",
+    "File:Granite Golem Icon.png",
+    "File:Gray Goblin Icon.png",
+    "File:Gray Shovemonster Icon.png",
+    "File:Green Banshee Icon.png",
+    "File:Green Bat Icon.png",
+    "File:Green Devil Icon.png",
+    "File:Green Dragon Icon.png",
+    "File:Green Evil Eye Icon.png",
+    "File:Green Gorgon Icon.png",
+    "File:Green Gorgon Statue Icon.png",
+    "File:Green Metrognome Icon.png",
+    "File:Green Monkey Icon.png",
+    "File:Green Orc Icon.png",
+    "File:Green Slime Icon.png",
+    "File:Grenade Charm Icon.png",
+    "File:Grenade Icon.png",
+    "File:Ham Icon.png",
+    "File:Hard Mode Sarcophagus Icon.png",
+    "File:Hargreaves Icon.png",
+    "File:Harp Icon.png",
+    "File:Harpy Icon.png",
+    "File:Hatsune Miku DLC Icon.png",
+    "File:Hatsune Miku DLC Off Icon.png",
+    "File:Heal Spell Icon.png",
+    "File:Health HUD.png",
+    "File:Heart Container Icon.png",
+    "File:Heart half locked.png",
+    "File:Heart Transplant Icon.png",
+    "File:Heavy Glass Armor Icon.png",
+    "File:Heavy Plate Icon.png",
+    "File:Heavy Shield Icon.png",
+    "File:Hellhound Icon.png",
+    "File:Helm Icon.png",
+    "File:Holster Icon.png",
+    "File:Holy Water Icon.png",
+    "File:Hot Coals Icon.png",
+    "File:HUD Coin Icon.png",
+    "File:Ice Beetle Icon.png",
+    "File:Ice Cauldron Icon.png",
+    "File:Ice Cauldron Mimic Icon.png",
+    "File:Ice Elemental Icon.png",
+    "File:Ice Icon.png",
+    "File:Ice Slime Icon.png",
+    "File:Ice Spirit Familiar (Follower) Icon.png",
+    "File:Ice Spirit Familiar Icon.png",
+    "File:Infernal Torch Icon.png",
+    "File:Infinite Bombs Icon.png",
+    "File:Infinite Sing Spell Icon.png",
+    "File:Jade Dagger Icon.png",
+    "File:Janitor Icon.png",
+    "File:Jeweled Dagger Icon.png",
+    "File:Jeweled Trident Icon.png",
+    "File:Jockey Icon.png",
+    "File:Karate Gi Icon.png",
+    "File:Key Combinations HUD.png",
+    "File:Key Icon.png",
+    "File:Kill Tutorial.png",
+    "File:King Conga Icon.png",
+    "File:King Icon.png",
+    "File:Klarinetta Icon.png",
+    "File:Knight Icon.png",
+    "File:Lance of Courage Icon.png",
+    "File:Lantern Icon.png",
+    "File:Lava Icon.png",
+    "File:Lead Boots Icon.png",
+    "File:Leather Armor Icon.png",
+    "File:Leprechaun Icon.png",
+    "File:Level Border Wall Icon.png",
+    "File:Lich Icon.png",
+    "File:Light Golem Icon.png",
+    "File:Light Minotaur Icon.png",
+    "File:Lit Bomb Icon.png",
+    "File:Locked Chest Icon.png",
+    "File:Locked Chest Mimic Icon.png",
+    "File:Locked Door Icon.png",
+    "File:Longsword Icon.png",
+    "File:Lucky Charm Icon.png",
+    "File:Luminous Torch Icon.png",
+    "File:Magic Apple Icon.png",
+    "File:Magic Carrot Icon.png",
+    "File:Magic Cheese Icon.png",
+    "File:Magic Cookies Icon.png",
+    "File:Magic Drumstick Icon.png",
+    "File:Magic Ham Icon.png",
+    "File:Magic Monkey Icon.png",
+    "File:Mannequin Icon.png",
+    "File:Map Icon.png",
+    "File:Mary Icon.png",
+    "File:Melody Icon.png",
+    "File:Merlin Icon.png",
+    "File:Metal Door Icon.png",
+    "File:Mimic Gargoyle Icon.png",
+    "File:Miner's Cap Icon.png",
+    "File:Minimap HUD.png",
+    "File:Mole Icon.png",
+    "File:Monk Icon.png",
+    "File:Monkey's Paw Icon.png",
+    "File:Monocle Icon.png",
+    "File:Monster Shop Wall Icon.png",
+    "File:Monstrous Shopkeeper Icon.png",
+    "File:Mummy Icon.png",
+    "File:Mushroom Light Icon.png",
+    "File:Nazar Charm Icon.png",
+    "File:NecroDancer Gargoyle Icon.png",
+    "File:NecroDancer Wall Icon.png",
+    "File:Neon Warlock Icon.png",
+    "File:Nocturna (Bat Form) Icon.png",
+    "File:Nocturna Icon.png",
+    "File:Nuke Icon.png",
+    "File:Obsidian Armor Icon.png",
+    "File:Obsidian Axe Icon.png",
+    "File:Obsidian Bow Icon.png",
+    "File:Obsidian Broadsword Icon.png",
+    "File:Obsidian Cat Icon.png",
+    "File:Obsidian Crossbow Icon.png",
+    "File:Obsidian Cutlass Icon.png",
+    "File:Obsidian Dagger Icon.png",
+    "File:Obsidian Flail Icon.png",
+    "File:Obsidian Harp Icon.png",
+    "File:Obsidian Longsword Icon.png",
+    "File:Obsidian Rapier Icon.png",
+    "File:Obsidian Shield Icon.png",
+    "File:Obsidian Shovel Icon.png",
+    "File:Obsidian Spear Icon.png",
+    "File:Obsidian Staff Icon.png",
+    "File:Obsidian Torch Icon.png",
+    "File:Obsidian Trident Icon.png",
+    "File:Obsidian Warhammer Icon.png",
+    "File:Obsidian Whip Icon.png",
+    "File:Ogre Icon.png",
+    "File:Omni Bounce Trap Icon.png",
+    "File:Onyx Axe Icon.png",
+    "File:Onyx Bow Icon.png",
+    "File:Onyx Broadsword Icon.png",
+    "File:Onyx Cat Icon.png",
+    "File:Onyx Crossbow Icon.png",
+    "File:Onyx Cutlass Icon.png",
+    "File:Onyx Dagger Icon.png",
+    "File:Onyx Flail Icon.png",
+    "File:Onyx Harp Icon.png",
+    "File:Onyx Longsword Icon.png",
+    "File:Onyx Rapier Icon.png",
+    "File:Onyx Spear Icon.png",
+    "File:Onyx Staff Icon.png",
+    "File:Onyx Trident Icon.png",
+    "File:Onyx Warhammer Icon.png",
+    "File:Onyx Whip Icon.png",
+    "File:Ooze Golem Icon.png",
+    "File:Ooze Icon.png",
+    "File:Orange Armadillo Icon.png",
+    "File:Orange Slime Icon.png",
+    "File:Pack of Holding Icon.png",
+    "File:Pawn Icon.png",
+    "File:Pawnbroker Icon.png",
+    "File:Pawnbroker Travel Rune Icon.png",
+    "File:Phantom Icon.png",
+    "File:Phasing Spring Onion Icon.png",
+    "File:Pickaxe Icon.png",
+    "File:Pink Evil Eye Icon.png",
+    "File:Pink Orc Icon.png",
+    "File:Pixie Icon.png",
+    "File:Plate Armor Icon.png",
+    "File:Potion Icon.png",
+    "File:Protection Charm Icon.png",
+    "File:Protectorc Icon.png",
+    "File:Proximity Gargoyle Icon.png",
+    "File:Pulse Scroll Icon.png",
+    "File:Pulse Spell Icon.png",
+    "File:Pulse Tome Icon.png",
+    "File:Purple Chest Icon.png",
+    "File:Purple Electric Mage Icon.png",
+    "File:Purple Electric Orb Icon.png",
+    "File:Purple Goblin Icon.png",
+    "File:Purple Monkey Icon.png",
+    "File:Purple Mushroom Icon.png",
+    "File:Purple Orc Icon.png",
+    "File:Purple Slime Icon.png",
+    "File:Quartz Armor Icon.png",
+    "File:Queen Icon.png",
+    "File:Quirk Complex Icon.png",
+    "File:Quirk NoSync Icon.png",
+    "File:Quirk Off Icon.png",
+    "File:Quirk On Icon.png",
+    "File:Rapier Icon.png",
+    "File:Rat Familiar (Follower) Icon.png",
+    "File:Rat Familiar Icon.png",
+    "File:Red Bat Icon.png",
+    "File:Red Bell Icon.png",
+    "File:Red Bishop Icon.png",
+    "File:Red Chest Icon.png",
+    "File:Red Chest Mimic Icon.png",
+    "File:Red Conga Line Icon.png",
+    "File:Red Devil Icon.png",
+    "File:Red Dragon Icon.png",
+    "File:Red Drum Tentacle Icon.png",
+    "File:Red Electric Mage Icon.png",
+    "File:Red Electric Orb Icon.png",
+    "File:Red Horn Tentacle Icon.png",
+    "File:Red Keytar Tentacle Icon.png",
+    "File:Red King Icon.png",
+    "File:Red Knight Icon.png",
+    "File:Red Lich Icon.png",
+    "File:Red Pawn Icon.png",
+    "File:Red Queen Icon.png",
+    "File:Red Rook Icon.png",
+    "File:Red String Tentacle Icon.png",
+    "File:Reflective Shield Icon.png",
+    "File:Return of the NecroDancer Boss Screen.png",
+    "File:Riches Scroll Icon.png",
+    "File:Rifle Icon.png",
+    "File:Ring of Becoming Icon.png",
+    "File:Ring of Charisma Icon.png",
+    "File:Ring of Courage Icon.png",
+    "File:Ring of Frost Icon.png",
+    "File:Ring of Gold Icon.png",
+    "File:Ring of Luck Icon.png",
+    "File:Ring of Mana Icon.png",
+    "File:Ring of Might Icon.png",
+    "File:Ring of Pain Icon.png",
+    "File:Ring of Peace Icon.png",
+    "File:Ring of Phasing Icon.png",
+    "File:Ring of Piercing Icon.png",
+    "File:Ring of Protection Icon.png",
+    "File:Ring of Regeneration Icon.png",
+    "File:Ring of Shadows Icon.png",
+    "File:Ring of Shielding Icon.png",
+    "File:Ring of Uncertainty Icon.png",
+    "File:Ring of War Icon.png",
+    "File:Ring of Wonder Icon.png",
+    "File:Risk Charm Icon.png",
+    "File:Rook Icon.png",
+    "File:Safe Attack Tutorial.png",
+    "File:Scatter Trap Icon.png",
+    "File:Scroll of Duplication Icon.png",
+    "File:Scroll of Need Icon.png",
+    "File:Shield Familiar (Follower) Icon.png",
+    "File:Shield Familiar Icon.png",
+    "File:Shield of Shove Icon.png",
+    "File:Shield of Strength Icon.png",
+    "File:Shield Scroll Icon.png",
+    "File:Shield Spell Icon.png",
+    "File:Shield Tome Icon.png",
+    "File:Shiny Armor Icon.png",
+    "File:Shock Monkey Icon.png",
+    "File:Shop Wall Icon.png",
+    "File:Shop Wall Mimic Icon.png",
+    "File:Shop Wall Top Cracked Icon.png",
+    "File:Shop Wall Top Icon.png",
+    "File:Shopkeeper Familiar (Follower) Icon.png",
+    "File:Shopkeeper Familiar Icon.png",
+    "File:Shopkeeper Ghost Icon.png",
+    "File:Shopkeeper Icon.png",
+    "File:Shops Tutorial.png",
+    "File:Shovel Icon.png",
+    "File:Shovel of Courage Icon.png",
+    "File:Shovel of Strength Icon.png",
+    "File:Shovemonster Icon.png",
+    "File:Shrine Mimic Icon.png",
+    "File:Shrine of Binding Icon.png",
+    "File:Shrine of Blood Icon.png",
+    "File:Shrine of Chance Icon.png",
+    "File:Shrine of Darkness Icon.png",
+    "File:Shrine of Duplication Icon.png",
+    "File:Shrine of Fire Icon.png",
+    "File:Shrine of Glass Icon.png",
+    "File:Shrine of No Return Icon.png",
+    "File:Shrine of Pace Icon.png",
+    "File:Shrine of Pain Icon.png",
+    "File:Shrine of Peace Icon.png",
+    "File:Shrine of Phasing Icon.png",
+    "File:Shrine of Rhythm Icon.png",
+    "File:Shrine of Risk Icon.png",
+    "File:Shrine of Sacrifice Icon.png",
+    "File:Shrine of Space Icon.png",
+    "File:Shrine of the Feast Icon.png",
+    "File:Shrine of Uncertainty Icon.png",
+    "File:Shrine of War Icon.png",
+    "File:Shriner Icon.png",
+    "File:Shriner Travel Rune Icon.png",
+    "File:Sing Spell Icon.png",
+    "File:Skittish Blademaster Icon.png",
+    "File:Sonar Icon.png",
+    "File:Spear Icon.png",
+    "File:Spider Icon.png",
+    "File:Spike Trap Icon.png",
+    "File:Spiked Ears Icon.png",
+    "File:Spring Onion Icon.png",
+    "File:Squishy Piston Icon.png",
+    "File:Staff Icon.png",
+    "File:Stage Wall Icon.png",
+    "File:Strength Charm Icon.png",
+    "File:Sunglasses Icon.png",
+    "File:Supporter Blood Shopkeeper Icon.png",
+    "File:Supporter Cadence Icon.png",
+    "File:Supporter Dove Icon.png",
+    "File:Supporter Food Shopkeeper Icon.png",
+    "File:Supporter Glass Shopkeeper Icon.png",
+    "File:Supporter Heph Icon.png",
+    "File:Supporter Merlin Icon.png",
+    "File:Supporter Monstrous Shopkeeper Icon.png",
+    "File:Supporter Nocturna Icon.png",
+    "File:Supporter Reaper Icon.png",
+    "File:Supporter Shopkeeper Ghost Icon.png",
+    "File:Supporter Shopkeeper Icon.png",
+    "File:Supporter Suzu Icon.png",
+    "File:Suzu Icon.png",
+    "File:Synchrony DLC Icon.png",
+    "File:Synchrony DLC Off Icon.png",
+    "File:Tar Ball Icon.png",
+    "File:Tar Icon.png",
+    "File:Tarmonster Icon.png",
+    "File:Teh Urn Icon.png",
+    "File:Teleport Trap Icon.png",
+    "File:Tempo Down Trap Icon.png",
+    "File:Tempo Icon.png",
+    "File:Tempo Up Trap Icon.png",
+    "File:The Conductor Boss Screen.png",
+    "File:The Conductor Icon.png",
+    "File:The Golden Lute Body Icon.png",
+    "File:The Golden Lute Boss Screen.png",
+    "File:The Golden Lute Head Icon.png",
+    "File:The Golden Lute Icon.png",
+    "File:The Mommy Icon.png",
+    "File:The NecroDancer Boss Screen.png",
+    "File:The NecroDancer Icon.png",
+    "File:Thief Icon.png",
+    "File:Throwing Charm Icon.png",
+    "File:Throwing Stars Icon.png",
+    "File:Titanium Axe Icon.png",
+    "File:Titanium Bow Icon.png",
+    "File:Titanium Broadsword Icon.png",
+    "File:Titanium Cat Icon.png",
+    "File:Titanium Crossbow Icon.png",
+    "File:Titanium Cutlass Icon.png",
+    "File:Titanium Dagger Icon.png",
+    "File:Titanium Flail Icon.png",
+    "File:Titanium Harp Icon.png",
+    "File:Titanium Longsword Icon.png",
+    "File:Titanium Rapier Icon.png",
+    "File:Titanium Shield Icon.png",
+    "File:Titanium Shovel Icon.png",
+    "File:Titanium Spear Icon.png",
+    "File:Titanium Staff Icon.png",
+    "File:Titanium Trident Icon.png",
+    "File:Titanium Warhammer Icon.png",
+    "File:Titanium Whip Icon.png",
+    "File:Tomb Stone Wall Icon.png",
+    "File:Torch Icon.png",
+    "File:Torch of Foresight Icon.png",
+    "File:Torch of Strength Icon.png",
+    "File:Torch of Walls Icon.png",
+    "File:Transform Spell Icon.png",
+    "File:Transmogrifier Icon.png",
+    "File:Transmogrifier Travel Rune Icon.png",
+    "File:Transmute Scroll Icon.png",
+    "File:Transmute Spell Icon.png",
+    "File:Transmute Tome Icon.png",
+    "File:Trapdoor Icon.png",
+    "File:Trident Icon.png",
+    "File:Virtual Armor Icon.png",
+    "File:Virtual Leather Armor Icon.png",
+    "File:Virtual Plate Armor Icon.png",
+    "File:Volatile Gargoyle Icon.png",
+    "File:Wall Mimic Icon.png",
+    "File:Wall Pig Icon.png",
+    "File:Wall Spikes Icon.png",
+    "File:Wand of Attraction Icon.png",
+    "File:Wand of Inversion Icon.png",
+    "File:War Drum Icon.png",
+    "File:Warhammer Icon.png",
+    "File:Warlock Icon.png",
+    "File:Water Ball Icon.png",
+    "File:Water Icon.png",
+    "File:Weapon of Uncertainty Icon.png",
+    "File:Weaponmaster Icon.png",
+    "File:Whip Icon.png",
+    "File:White Armadillo Icon.png",
+    "File:White Armored Skeleton Icon.png",
+    "File:White Chest Mimic Icon.png",
+    "File:White Conga Line Icon.png",
+    "File:White Monkey Icon.png",
+    "File:White Sarcophagus Icon.png",
+    "File:White Skeleton Icon.png",
+    "File:White Skeleton Knight Icon.png",
+    "File:White Skeleton Mage Icon.png",
+    "File:White Slime Icon.png",
+    "File:Wight Icon.png",
+    "File:Wind Gargoyle Icon.png",
+    "File:Winged Boots Icon.png",
+    "File:Wire Icon.png",
+    "File:Wisp Icon.png",
+    "File:Wooden Shield Icon.png",
+    "File:Wraith Icon.png",
+    "File:Yellow Armadillo Icon.png",
+    "File:Yellow Armored Skeleton Icon.png",
+    "File:Yellow Conga Line Icon.png",
+    "File:Yellow Direbat Icon.png",
+    "File:Yellow Sarcophagus Icon.png",
+    "File:Yellow Skeleton Icon.png",
+    "File:Yellow Skeleton Knight Icon.png",
+    "File:Yellow Skeleton Mage Icon.png",
+    "File:Yellow Skull Icon.png",
+    "File:Yeti Icon.png",
+    "File:Zombie Icon.png",
+    "File:Zone1 Catacomb Wall Cracked Icon.png",
+    "File:Zone1 Catacomb Wall Icon.png",
+    "File:Zone1 Dirt Wall Cracked Icon.png",
+    "File:Zone1 Dirt Wall Icon.png",
+    "File:Zone1 Dirt Wall With Gold Icon.png",
+    "File:Zone1 Stone Wall Cracked Icon.png",
+    "File:Zone1 Stone Wall Icon.png",
+    "File:Zone2 Dirt Wall Icon.png",
+    "File:Zone2 Stone Wall Icon.png",
+    "File:Zone3 Cold Dirt Wall Icon.png",
+    "File:Zone3 Cold Stone Wall Icon.png",
+    "File:Zone3 Hot Dirt Wall Icon.png",
+    "File:Zone3 Hot Stone Wall Icon.png",
+    "File:Zone4 Catacomb Wall Icon.png",
+    "File:Zone4 Dirt Wall Icon.png",
+    "File:Zone4 Stone Wall Icon.png",
+    "File:Zone5 Catacomb Wall Icon.png",
+    "File:Zone5 Dirt Wall Icon.png",
+    "File:Zone5 Stone Wall Icon.png",
+    "File:Zweihänder Icon.png",
+    "Fun:Ring of Shadows",
+    "Talk:Shrine of Fire",
+    "Template:!",
+    "Template:Dig level",
+    "Template:Enemy navbox",
+    "Template:Gold",
+    "Template:Hatnote templates",
+    "Template:MainNav",
+    "User talk:Ocre307",
+    "User:Marukyu/Sandbox/Template:ModNav",
+    "User:TattersTheBat/sandbox",
+    "User:TattersTheBat/sandbox/Water",
+    "User:TattersTheBat/sandbox/Zone 2",
+    "User:Thea(ND)/common.css",
+    "User:Thea(ND)/sandbox/Crate-likes",
+    "User:Thea(ND)/sandbox/menu overhaul",
+    "User:Thea(ND)/sandbox/Monster",
+    "User:Thea(ND)/sandbox/Vaults",
+    "User:Thea(ND)/vector-2022.css",
+    "User:Thunder100/sandbox",
+    "User:Uiqoo/sandbox"
+  ],
+  "redirectsCount": 503,
+  "redirectPagesListed": 502,
+  "redirects": [
+    {
+      "from": "A-Rival",
+      "to": "A Rival"
+    },
+    {
+      "from": "All Zones Mode",
+      "to": "All Zones"
+    },
+    {
+      "from": "Alternate Shopkeeper",
+      "to": "Nicolas Daoust"
+    },
+    {
+      "from": "Amplified",
+      "to": "Crypt of the NecroDancer: AMPLIFIED"
+    },
+    {
+      "from": "AMPLIFIED",
+      "to": "Crypt of the NecroDancer: AMPLIFIED"
+    },
+    {
+      "from": "Aria Amplified",
+      "to": "FamilyJules7x"
+    },
+    {
+      "from": "Aria Awakened",
+      "to": "FamilyJules7x"
+    },
+    {
+      "from": "Aria's Ascent",
+      "to": "FamilyJules7x"
+    },
+    {
+      "from": "ARival",
+      "to": "A Rival"
+    },
+    {
+      "from": "Armadillos",
+      "to": "Armadillo"
+    },
+    {
+      "from": "Armor",
+      "to": "Body"
+    },
+    {
+      "from": "Armor Skeleton",
+      "to": "Armored Skeleton"
+    },
+    {
+      "from": "Armor skeleton",
+      "to": "Armored Skeleton"
+    },
+    {
+      "from": "Armored skeleton",
+      "to": "Armored Skeleton"
+    },
+    {
+      "from": "Armors",
+      "to": "Body"
+    },
+    {
+      "from": "Asuka",
+      "to": "Character Skins"
+    },
+    {
+      "from": "Bancho",
+      "to": "Character Skins"
+    },
+    {
+      "from": "Base Soundtrack",
+      "to": "Danny B"
+    },
+    {
+      "from": "Blademasters",
+      "to": "Blademaster"
+    },
+    {
+      "from": "Blood Nightmare",
+      "to": "Nightmare"
+    },
+    {
+      "from": "Blood Shopkeeper",
+      "to": "Shopkeeper"
+    },
+    {
+      "from": "Bomb",
+      "to": "Bomb (Item)"
+    },
+    {
+      "from": "Bomb Lore",
+      "to": "Codex"
+    },
+    {
+      "from": "Boss",
+      "to": "Bosses"
+    },
+    {
+      "from": "Cadence (Supporter)",
+      "to": "Crypt of the NecroDancer: Supporter Upgrade"
+    },
+    {
+      "from": "Cantata",
+      "to": "Character Skins"
+    },
+    {
+      "from": "Cauldrons",
+      "to": "Cauldron"
+    },
+    {
+      "from": "Character",
+      "to": "Characters"
+    },
+    {
+      "from": "Charisma",
+      "to": "Ring of Charisma"
+    },
+    {
+      "from": "Charm of Nazar",
+      "to": "Nazar Charm"
+    },
+    {
+      "from": "Charms",
+      "to": "Misc"
+    },
+    {
+      "from": "CharSkins",
+      "to": "Character Skins"
+    },
+    {
+      "from": "Chest",
+      "to": "Chests"
+    },
+    {
+      "from": "Chiaki Nanami",
+      "to": "Character Skins"
+    },
+    {
+      "from": "Chicken",
+      "to": "Drumstick"
+    },
+    {
+      "from": "Chipped of the NecroDancer",
+      "to": "Chipzel"
+    },
+    {
+      "from": "Choral",
+      "to": "Character Skins"
+    },
+    {
+      "from": "Co-op",
+      "to": "Multiplayer"
+    },
+    {
+      "from": "Coin Multiplier",
+      "to": "Groove Chain"
+    },
+    {
+      "from": "Coldsteel",
+      "to": "Crypt of the NecroDancer: Hatsune Miku Character DLC"
+    },
+    {
+      "from": "Collaboration",
+      "to": "Crossovers"
+    },
+    {
+      "from": "Collaborations",
+      "to": "Crossovers"
+    },
+    {
+      "from": "Colloquialism",
+      "to": "Community Names"
+    },
+    {
+      "from": "Colloquialisms",
+      "to": "Community Names"
+    },
+    {
+      "from": "Community Names",
+      "to": "Fun:Community Names"
+    },
+    {
+      "from": "Conductor",
+      "to": "The Conductor"
+    },
+    {
+      "from": "Conga Line",
+      "to": "King Conga"
+    },
+    {
+      "from": "Consumables",
+      "to": "Action"
+    },
+    {
+      "from": "Coop",
+      "to": "Multiplayer"
+    },
+    {
+      "from": "Cosio",
+      "to": "Groove Coaster (Soundtrack)"
+    },
+    {
+      "from": "Costume",
+      "to": "Character Skins"
+    },
+    {
+      "from": "CR",
+      "to": "Coral Riff"
+    },
+    {
+      "from": "Crate-like",
+      "to": "Crate-likes"
+    },
+    {
+      "from": "Cratelike",
+      "to": "Crate-likes"
+    },
+    {
+      "from": "Cratelikes",
+      "to": "Crate-likes"
+    },
+    {
+      "from": "Crates",
+      "to": "Crate"
+    },
+    {
+      "from": "Crossover",
+      "to": "Crossovers"
+    },
+    {
+      "from": "Crown of thorns",
+      "to": "Crown of Thorns"
+    },
+    {
+      "from": "Crypt of the Necrodancer",
+      "to": "Crypt of the NecroDancer"
+    },
+    {
+      "from": "CryptArena",
+      "to": "Versus mode"
+    },
+    {
+      "from": "Cynthia",
+      "to": "Character Skins"
+    },
+    {
+      "from": "Dagger of Frost",
+      "to": "Dagger"
+    },
+    {
+      "from": "Dagger of Phasing",
+      "to": "Dagger"
+    },
+    {
+      "from": "Damage types",
+      "to": "Damage attributes"
+    },
+    {
+      "from": "Danganronpa",
+      "to": "Danganronpa (Soundtrack)"
+    },
+    {
+      "from": "Danganronpa Skins",
+      "to": "Character Skins"
+    },
+    {
+      "from": "Danny",
+      "to": "Danny B"
+    },
+    {
+      "from": "Danny Baranowsky",
+      "to": "Danny B"
+    },
+    {
+      "from": "DannyB",
+      "to": "Danny B"
+    },
+    {
+      "from": "DannyBStyle",
+      "to": "Danny B"
+    },
+    {
+      "from": "Dark Golem",
+      "to": "Golem"
+    },
+    {
+      "from": "Dark golem",
+      "to": "Golem"
+    },
+    {
+      "from": "DB",
+      "to": "Deep Blues"
+    },
+    {
+      "from": "Db",
+      "to": "Deep Blues"
+    },
+    {
+      "from": "Deep Sea Bass",
+      "to": "Coral Riff"
+    },
+    {
+      "from": "Deviled egg",
+      "to": "Devil"
+    },
+    {
+      "from": "Deviled Egg",
+      "to": "Devil"
+    },
+    {
+      "from": "Direbats",
+      "to": "Direbat"
+    },
+    {
+      "from": "Dirt Golem",
+      "to": "Golem"
+    },
+    {
+      "from": "Dirt golem",
+      "to": "Golem"
+    },
+    {
+      "from": "DM",
+      "to": "Death Metal"
+    },
+    {
+      "from": "Dm",
+      "to": "Death Metal"
+    },
+    {
+      "from": "Dove (Supporter)",
+      "to": "Crypt of the NecroDancer: Supporter Upgrade"
+    },
+    {
+      "from": "DR",
+      "to": "Dead Ringer"
+    },
+    {
+      "from": "Dragon Dance",
+      "to": "Dragon"
+    },
+    {
+      "from": "Dragon Lore",
+      "to": "Codex"
+    },
+    {
+      "from": "Drum",
+      "to": "War Drum"
+    },
+    {
+      "from": "DynChar",
+      "to": "Dynamic Characters"
+    },
+    {
+      "from": "Editor",
+      "to": "Level Editor"
+    },
+    {
+      "from": "EDM",
+      "to": "A Rival"
+    },
+    {
+      "from": "Electric Dagger",
+      "to": "Dagger"
+    },
+    {
+      "from": "Electric Leek",
+      "to": "Spring Onion"
+    },
+    {
+      "from": "Electric Spring Onion",
+      "to": "Spring Onion"
+    },
+    {
+      "from": "Elementals",
+      "to": "Elemental"
+    },
+    {
+      "from": "Enemies",
+      "to": "Monsters"
+    },
+    {
+      "from": "Enemy Culling",
+      "to": "Innate Peace"
+    },
+    {
+      "from": "Enemy priority",
+      "to": "Priority"
+    },
+    {
+      "from": "Ensemble",
+      "to": "Ensemble Mode"
+    },
+    {
+      "from": "Explorer's Boots",
+      "to": "Explorers Boots"
+    },
+    {
+      "from": "Explorers boots",
+      "to": "Explorers Boots"
+    },
+    {
+      "from": "External damage",
+      "to": "Damage attributes"
+    },
+    {
+      "from": "Feets",
+      "to": "Feet"
+    },
+    {
+      "from": "File:Banshee Icon.png",
+      "to": "File:Blue Banshee Icon.png"
+    },
+    {
+      "from": "File:Black Sarcophagi Icon.png",
+      "to": "File:Black Sarcophagus Icon.png"
+    },
+    {
+      "from": "File:Cadence (Supporter) Icon.png",
+      "to": "File:Supporter Cadence Icon.png"
+    },
+    {
+      "from": "File:Conductor Sarcophagi Icon.png",
+      "to": "File:Conductor Sarcophagus Icon.png"
+    },
+    {
+      "from": "File:CotND x Miku Logo.png",
+      "to": "File:CotND × Miku Logo.png"
+    },
+    {
+      "from": "File:Cracked Floor 1 Icon.png",
+      "to": "File:Cracked Floor Icon.png"
+    },
+    {
+      "from": "File:Danny B Snippet.ogg",
+      "to": "File:DannyB Snippet.ogg"
+    },
+    {
+      "from": "File:Diamond Icon.png",
+      "to": "File:Diamond (Currency) Icon.png"
+    },
+    {
+      "from": "File:Digital Stars 2020 Cover.jpg",
+      "to": "File:Digital Stars 2021 Cover.jpg"
+    },
+    {
+      "from": "File:Dove (Supporter) Icon.png",
+      "to": "File:Supporter Dove Icon.png"
+    },
+    {
+      "from": "File:Electric Dagger Image.png",
+      "to": "File:Electric Dagger Icon.png"
+    },
+    {
+      "from": "File:Electric Leek Icon.png",
+      "to": "File:Electric Spring Onion Icon.png"
+    },
+    {
+      "from": "File:Enemy heart empty.png",
+      "to": "File:TEMP heart empty small.png"
+    },
+    {
+      "from": "File:Enemy heart.png",
+      "to": "File:TEMP heart small.png"
+    },
+    {
+      "from": "File:FamilyJules7x Snippet.ogg",
+      "to": "File:FamilyJules7X Snippet.ogg"
+    },
+    {
+      "from": "File:File:Hard Mode Sarcophagi Icon.png",
+      "to": "File:Hard Mode Sarcophagus Icon.png"
+    },
+    {
+      "from": "File:Floor crack zone 1 (1).png",
+      "to": "File:Open Cracked Floor 1 Icon.png"
+    },
+    {
+      "from": "File:Freeze Scroll Icon.png",
+      "to": "File:Freeze Enemies Scroll Icon.png"
+    },
+    {
+      "from": "File:Freeze Spell Icon.png",
+      "to": "File:Freeze Enemies Spell Icon.png"
+    },
+    {
+      "from": "File:GC CRAB Icon.png",
+      "to": "File:GC Crab Icon.png"
+    },
+    {
+      "from": "File:Hajimi Hinata Icon.png",
+      "to": "File:Hinata Hajime Icon.png"
+    },
+    {
+      "from": "File:Hard Mode Sarcophagi Icon.png",
+      "to": "File:Hard Mode Sarcophagus Icon.png"
+    },
+    {
+      "from": "File:Heph Icon.png",
+      "to": "File:Hephaestus Icon.png"
+    },
+    {
+      "from": "File:Lamb Icon.png",
+      "to": "File:Marv Icon.png"
+    },
+    {
+      "from": "File:Leather.png",
+      "to": "File:Virtual Leather Armor Icon.png"
+    },
+    {
+      "from": "File:Leek Icon.png",
+      "to": "File:Spring Onion Icon.png"
+    },
+    {
+      "from": "File:Miku Icon.png",
+      "to": "File:Hatsune Miku Icon.png"
+    },
+    {
+      "from": "File:Necrodancer Gargoyle Icon.png",
+      "to": "File:NecroDancer Gargoyle Icon.png"
+    },
+    {
+      "from": "File:Necrodancer Wall Icon.png",
+      "to": "File:NecroDancer Wall Icon.png"
+    },
+    {
+      "from": "File:New Piskel.png",
+      "to": "File:Supporter Upgrade DLC Off Icon.png"
+    },
+    {
+      "from": "File:Nocturna (Supporter) Icon.png",
+      "to": "File:Supporter Nocturna Icon.png"
+    },
+    {
+      "from": "File:Phasing Leek Icon.png",
+      "to": "File:Phasing Spring Onion Icon.png"
+    },
+    {
+      "from": "File:Player heart empty.png",
+      "to": "File:Heart empty.png"
+    },
+    {
+      "from": "File:Player heart half.png",
+      "to": "File:Heart half.png"
+    },
+    {
+      "from": "File:Player heart.png",
+      "to": "File:Heart.png"
+    },
+    {
+      "from": "File:Quirks Off icon.png",
+      "to": "File:Quirks Off Icon.png"
+    },
+    {
+      "from": "File:Reaper (Supporter) Icon.png",
+      "to": "File:Supporter Reaper Icon.png"
+    },
+    {
+      "from": "File:Return of the Necrodancer Boss Screen.png",
+      "to": "File:Return of the NecroDancer Boss Screen.png"
+    },
+    {
+      "from": "File:Scroll of Gigantism",
+      "to": "File:Gigantism Scroll Icon.png"
+    },
+    {
+      "from": "File:Scroll of Gigantism Icon.png",
+      "to": "File:Gigantism Scroll Icon.png"
+    },
+    {
+      "from": "File:Shield Icon.png",
+      "to": "File:Wooden Shield Icon.png"
+    },
+    {
+      "from": "File:Suzu (Supporter) Icon.png",
+      "to": "File:Supporter Suzu Icon.png"
+    },
+    {
+      "from": "File:Swarm Sarcophagi Icon.png",
+      "to": "File:Hard Mode Sarcophagus Icon.png"
+    },
+    {
+      "from": "File:Swarm Sarcophagus Icon.png",
+      "to": "File:Hard Mode Sarcophagus Icon.png"
+    },
+    {
+      "from": "File:Synchrony Art.jpg",
+      "to": "File:SYNCHRONY Art.jpg"
+    },
+    {
+      "from": "File:The Necrodancer Boss Screen.png",
+      "to": "File:The NecroDancer Boss Screen.png"
+    },
+    {
+      "from": "File:The Necrodancer Icon.png",
+      "to": "File:The NecroDancer Icon.png"
+    },
+    {
+      "from": "File:Uncle Eli Icon.png",
+      "to": "File:Eli Icon.png"
+    },
+    {
+      "from": "File:White Sarcophagi Icon.png",
+      "to": "File:White Sarcophagus Icon.png"
+    },
+    {
+      "from": "File:Yellow Sarcophagi Icon.png",
+      "to": "File:Yellow Sarcophagus Icon.png"
+    },
+    {
+      "from": "File:Yodel Eclipse of the Heart.jpg",
+      "to": "File:Yodel Eclipse of the Heart Album Cover.jpg"
+    },
+    {
+      "from": "File:Zweihander Icon.png",
+      "to": "File:Zweihänder Icon.png"
+    },
+    {
+      "from": "Fire Beetle",
+      "to": "Beetle"
+    },
+    {
+      "from": "Fire Cauldron",
+      "to": "Cauldron"
+    },
+    {
+      "from": "Fire cauldron",
+      "to": "Cauldron"
+    },
+    {
+      "from": "Fire Damage",
+      "to": "Damage attributes"
+    },
+    {
+      "from": "Fireball",
+      "to": "Fireball Spell"
+    },
+    {
+      "from": "Floor Hazard",
+      "to": "Floor Hazards"
+    },
+    {
+      "from": "Floor hazard",
+      "to": "Floor Hazards"
+    },
+    {
+      "from": "Floor hazards",
+      "to": "Floor Hazards"
+    },
+    {
+      "from": "Floor Value",
+      "to": "Item Chances"
+    },
+    {
+      "from": "FM",
+      "to": "Fortissimole"
+    },
+    {
+      "from": "Food",
+      "to": "Action"
+    },
+    {
+      "from": "Food Shopkeeper",
+      "to": "Shopkeeper"
+    },
+    {
+      "from": "Footwear",
+      "to": "Feet"
+    },
+    {
+      "from": "Freddie",
+      "to": "Shopkeeper"
+    },
+    {
+      "from": "Freddie Merchantry",
+      "to": "Shopkeeper"
+    },
+    {
+      "from": "Frederick",
+      "to": "Shopkeeper"
+    },
+    {
+      "from": "Frederick Merchantry",
+      "to": "Shopkeeper"
+    },
+    {
+      "from": "Freestyle Retro",
+      "to": "Virt"
+    },
+    {
+      "from": "Freeze Scroll",
+      "to": "Freeze Enemies Scroll"
+    },
+    {
+      "from": "Freeze Spell",
+      "to": "Freeze Enemies Spell"
+    },
+    {
+      "from": "Frog socks",
+      "to": "Boots of Leaping"
+    },
+    {
+      "from": "FSW",
+      "to": "Frankensteinway"
+    },
+    {
+      "from": "Fun:Names:Template:Monster",
+      "to": "Fun:Names/Template:Monster"
+    },
+    {
+      "from": "Fun:Template:Monster",
+      "to": "Fun:Names:Template:Monster"
+    },
+    {
+      "from": "Funny feet",
+      "to": "Boots of Lunging"
+    },
+    {
+      "from": "Game modes",
+      "to": "Extra Modes"
+    },
+    {
+      "from": "Gameplay Basics",
+      "to": "Guide:Gameplay Basics"
+    },
+    {
+      "from": "GC CRAB",
+      "to": "Character Skins"
+    },
+    {
+      "from": "Ghost Shopkeeper",
+      "to": "Shopkeeper Ghost"
+    },
+    {
+      "from": "Gl",
+      "to": "Golden Lute"
+    },
+    {
+      "from": "Glass Shopkeeper",
+      "to": "Shopkeeper"
+    },
+    {
+      "from": "Gold (weapon type)",
+      "to": "Gold (weapon material)"
+    },
+    {
+      "from": "Gold lute",
+      "to": "Golden Lute (Weapon)"
+    },
+    {
+      "from": "Gold pile",
+      "to": "Gold"
+    },
+    {
+      "from": "Golden",
+      "to": "Gold (weapon material)"
+    },
+    {
+      "from": "Golems",
+      "to": "Golem"
+    },
+    {
+      "from": "Gong",
+      "to": "Bell"
+    },
+    {
+      "from": "Goolem",
+      "to": "Golem"
+    },
+    {
+      "from": "Greaves",
+      "to": "Hargreaves"
+    },
+    {
+      "from": "Greg",
+      "to": "Bat"
+    },
+    {
+      "from": "Groove Coaster",
+      "to": "Groove Coaster (Soundtrack)"
+    },
+    {
+      "from": "Groove Coaster Skins",
+      "to": "Character Skins"
+    },
+    {
+      "from": "Hajime Hinata",
+      "to": "Character Skins"
+    },
+    {
+      "from": "Hatsune Miku (Character)",
+      "to": "Hatsune Miku"
+    },
+    {
+      "from": "Hatsune Miku (DLC)",
+      "to": "Crypt of the NecroDancer: Hatsune Miku Character DLC"
+    },
+    {
+      "from": "Hatsune Miku Character DLC",
+      "to": "Crypt of the NecroDancer: Hatsune Miku Character DLC"
+    },
+    {
+      "from": "Hatsune Miku DLC",
+      "to": "Crypt of the NecroDancer: Hatsune Miku Character DLC"
+    },
+    {
+      "from": "Headgear",
+      "to": "Head"
+    },
+    {
+      "from": "Hearts",
+      "to": "Health"
+    },
+    {
+      "from": "Heph",
+      "to": "Hephaestus"
+    },
+    {
+      "from": "Hot Coal",
+      "to": "Hot Coals"
+    },
+    {
+      "from": "How To Get Away With Murder",
+      "to": "Codex"
+    },
+    {
+      "from": "Ibuki Mioda",
+      "to": "Character Skins"
+    },
+    {
+      "from": "Ice Cauldron",
+      "to": "Cauldron"
+    },
+    {
+      "from": "Ice cauldron",
+      "to": "Cauldron"
+    },
+    {
+      "from": "Iframe",
+      "to": "Invincibility"
+    },
+    {
+      "from": "Iframes",
+      "to": "Invincibility"
+    },
+    {
+      "from": "Innate peace",
+      "to": "Special:MyLanguage/Innate Peace"
+    },
+    {
+      "from": "Internal damage",
+      "to": "Damage attributes"
+    },
+    {
+      "from": "Item",
+      "to": "Items"
+    },
+    {
+      "from": "Item ban",
+      "to": "Item Chances"
+    },
+    {
+      "from": "Item bans",
+      "to": "Item Chances"
+    },
+    {
+      "from": "Item Bans Table",
+      "to": "Item Chances"
+    },
+    {
+      "from": "Item pool",
+      "to": "Item Chances"
+    },
+    {
+      "from": "Item slot",
+      "to": "Items"
+    },
+    {
+      "from": "Item Slots",
+      "to": "Items"
+    },
+    {
+      "from": "Jake Kaufman",
+      "to": "Virt"
+    },
+    {
+      "from": "Jeweled Dagger",
+      "to": "Dagger"
+    },
+    {
+      "from": "Johnatron",
+      "to": "Girlfriend Records"
+    },
+    {
+      "from": "Jules Conroy",
+      "to": "FamilyJules7x"
+    },
+    {
+      "from": "Junko Enoshima",
+      "to": "Character Skins"
+    },
+    {
+      "from": "KC",
+      "to": "King Conga"
+    },
+    {
+      "from": "Kenka Bancho Skin",
+      "to": "Character Skins"
+    },
+    {
+      "from": "King",
+      "to": "Deep Blues"
+    },
+    {
+      "from": "Lamb",
+      "to": "Marv"
+    },
+    {
+      "from": "Leek",
+      "to": "Spring Onion"
+    },
+    {
+      "from": "Legacy Chipzel",
+      "to": "Chipzel"
+    },
+    {
+      "from": "Leprechauns",
+      "to": "Leprechaun"
+    },
+    {
+      "from": "Light Golem",
+      "to": "Golem"
+    },
+    {
+      "from": "Light golem",
+      "to": "Golem"
+    },
+    {
+      "from": "Linka",
+      "to": "Character Skins"
+    },
+    {
+      "from": "Lobby NPCs",
+      "to": "Lobby NPC"
+    },
+    {
+      "from": "Locked Shops",
+      "to": "Shops"
+    },
+    {
+      "from": "Lord",
+      "to": "Lords"
+    },
+    {
+      "from": "Lute",
+      "to": "Golden Lute (Weapon)"
+    },
+    {
+      "from": "Magic Chicken",
+      "to": "Magic Drumstick"
+    },
+    {
+      "from": "Makoto Naegi",
+      "to": "Character Skins"
+    },
+    {
+      "from": "Marv (sheep)",
+      "to": "Marv"
+    },
+    {
+      "from": "Mary (sheep)",
+      "to": "Marv"
+    },
+    {
+      "from": "Mary's lamb",
+      "to": "Marv"
+    },
+    {
+      "from": "Mary's Lamb",
+      "to": "Marv"
+    },
+    {
+      "from": "Mary's sheep",
+      "to": "Marv"
+    },
+    {
+      "from": "Mary's Sheep",
+      "to": "Marv"
+    },
+    {
+      "from": "Masafumi Takada",
+      "to": "Danganronpa (Soundtrack)"
+    },
+    {
+      "from": "Melody Mixes",
+      "to": "A Rival"
+    },
+    {
+      "from": "Metal",
+      "to": "FamilyJules7x"
+    },
+    {
+      "from": "Miku",
+      "to": "Hatsune Miku"
+    },
+    {
+      "from": "Miners Cap",
+      "to": "Miner's Cap"
+    },
+    {
+      "from": "Miniboss",
+      "to": "Minibosses"
+    },
+    {
+      "from": "Mod",
+      "to": "Mods"
+    },
+    {
+      "from": "Mode",
+      "to": "Extra Modes"
+    },
+    {
+      "from": "Modes",
+      "to": "Extra Modes"
+    },
+    {
+      "from": "Mommy",
+      "to": "The Mommy"
+    },
+    {
+      "from": "Monkeys",
+      "to": "Monkey"
+    },
+    {
+      "from": "Monokuma",
+      "to": "Character Skins"
+    },
+    {
+      "from": "Monomi",
+      "to": "Character Skins"
+    },
+    {
+      "from": "Monster",
+      "to": "Monsters"
+    },
+    {
+      "from": "Monstrous Shopkeeper",
+      "to": "Shopkeeper"
+    },
+    {
+      "from": "Multiplayer mode",
+      "to": "Multiplayer"
+    },
+    {
+      "from": "Multiplayer Mode",
+      "to": "Multiplayer"
+    },
+    {
+      "from": "Nazar charm",
+      "to": "Nazar Charm"
+    },
+    {
+      "from": "ND1",
+      "to": "The NecroDancer"
+    },
+    {
+      "from": "ND2",
+      "to": "Return of the NecroDancer"
+    },
+    {
+      "from": "NecroDancer (game)",
+      "to": "Crypt of the NecroDancer"
+    },
+    {
+      "from": "Necrodancer (game)",
+      "to": "Crypt of the NecroDancer"
+    },
+    {
+      "from": "NecroDancer I",
+      "to": "The NecroDancer"
+    },
+    {
+      "from": "NecroDancer II",
+      "to": "Return of the NecroDancer"
+    },
+    {
+      "from": "NecroDancer Wiki:ABOUT",
+      "to": "NecroDancer Wiki:About"
+    },
+    {
+      "from": "NecroDancer Wiki:C",
+      "to": "NecroDancer Wiki:Contribute"
+    },
+    {
+      "from": "NecroDancer Wiki:CONTRIB",
+      "to": "NecroDancer Wiki:Contribute"
+    },
+    {
+      "from": "NecroDancer Wiki:CONTRIBUTE",
+      "to": "NecroDancer Wiki:Contribute"
+    },
+    {
+      "from": "NecroDancer Wiki:DISAMBIG",
+      "to": "NecroDancer Wiki:Disambiguation pages"
+    },
+    {
+      "from": "NecroDancer Wiki:DISAMBIGUATION",
+      "to": "NecroDancer Wiki:Disambiguation pages"
+    },
+    {
+      "from": "NecroDancer Wiki:Disambiguation",
+      "to": "NecroDancer Wiki:Disambiguation pages"
+    },
+    {
+      "from": "NecroDancer Wiki:Main",
+      "to": "NecroDancer Wiki:About"
+    },
+    {
+      "from": "NecroDancer Wiki:Shortcut",
+      "to": "Special:WhatLinksHere/NecroDancer Wiki:Shortcut"
+    },
+    {
+      "from": "NecroDancer Wiki:Stubs",
+      "to": "Template:Stub"
+    },
+    {
+      "from": "NecroDancer Wiki:VisualEditor",
+      "to": "NecroDancer Wiki:Contribute"
+    },
+    {
+      "from": "NecroEdit",
+      "to": "Level Editor"
+    },
+    {
+      "from": "Need",
+      "to": "Scroll of Need"
+    },
+    {
+      "from": "Nickname",
+      "to": "Community Names"
+    },
+    {
+      "from": "Nicknames",
+      "to": "Community Names"
+    },
+    {
+      "from": "Nocturna (Supporter)",
+      "to": "Crypt of the NecroDancer: Supporter Upgrade"
+    },
+    {
+      "from": "Non-weapon damage",
+      "to": "Damage attributes"
+    },
+    {
+      "from": "Nuke",
+      "to": "Grenade Charm"
+    },
+    {
+      "from": "Oc Remix",
+      "to": "OC Remix"
+    },
+    {
+      "from": "Octavian",
+      "to": "Bard"
+    },
+    {
+      "from": "Oituib",
+      "to": "Potion"
+    },
+    {
+      "from": "Ooze Golem",
+      "to": "Golem"
+    },
+    {
+      "from": "Ooze golem",
+      "to": "Golem"
+    },
+    {
+      "from": "OverClocked Remix",
+      "to": "OC Remix"
+    },
+    {
+      "from": "Phasing damage",
+      "to": "Damage attributes"
+    },
+    {
+      "from": "Phasing Leek",
+      "to": "Spring Onion"
+    },
+    {
+      "from": "Phasing Spring Onion",
+      "to": "Spring Onion"
+    },
+    {
+      "from": "Physical damage",
+      "to": "Damage attributes"
+    },
+    {
+      "from": "Piercing damage",
+      "to": "Damage attributes"
+    },
+    {
+      "from": "Priority mechanic",
+      "to": "Priority"
+    },
+    {
+      "from": "Prismatic Mirror",
+      "to": "Mirror"
+    },
+    {
+      "from": "Prismatic Mirror (Slanted)",
+      "to": "Mirror"
+    },
+    {
+      "from": "Real Voice Shopkeeper",
+      "to": "Nicolas Daoust"
+    },
+    {
+      "from": "Reaper (Supporter)",
+      "to": "Crypt of the NecroDancer: Supporter Upgrade"
+    },
+    {
+      "from": "Red Dragon",
+      "to": "Dragon"
+    },
+    {
+      "from": "Red Dragon Dance",
+      "to": "Dragon"
+    },
+    {
+      "from": "Return of the Necrodancer",
+      "to": "Return of the NecroDancer"
+    },
+    {
+      "from": "Ring of heal",
+      "to": "Ring of Regeneration"
+    },
+    {
+      "from": "Ring of healing",
+      "to": "Ring of Regeneration"
+    },
+    {
+      "from": "Ring of peace",
+      "to": "Ring of Peace"
+    },
+    {
+      "from": "Ring of regen",
+      "to": "Ring of Regeneration"
+    },
+    {
+      "from": "Ring of regeneration",
+      "to": "Ring of Regeneration"
+    },
+    {
+      "from": "Ring of shadow",
+      "to": "Ring of Shadows"
+    },
+    {
+      "from": "Ring of shielding",
+      "to": "Ring of Shielding"
+    },
+    {
+      "from": "Ring Of War",
+      "to": "Ring of War"
+    },
+    {
+      "from": "Ring of war",
+      "to": "Ring of War"
+    },
+    {
+      "from": "Rings",
+      "to": "Ring"
+    },
+    {
+      "from": "Runes",
+      "to": "Secret Shop"
+    },
+    {
+      "from": "Sarcophagi",
+      "to": "Sarcophagus"
+    },
+    {
+      "from": "Sarcophaguses",
+      "to": "Sarcophagus"
+    },
+    {
+      "from": "Sayaka Maizono",
+      "to": "Character Skins"
+    },
+    {
+      "from": "Scroll of Gigantism",
+      "to": "Gigantism Scroll"
+    },
+    {
+      "from": "Secret Shop",
+      "to": "Shops"
+    },
+    {
+      "from": "Secret Shops",
+      "to": "Shops"
+    },
+    {
+      "from": "Sferro",
+      "to": "Girlfriend Records"
+    },
+    {
+      "from": "Sheep",
+      "to": "Marv"
+    },
+    {
+      "from": "Shields",
+      "to": "Shield"
+    },
+    {
+      "from": "Shiren",
+      "to": "Character Skins"
+    },
+    {
+      "from": "Shiren the Wanderer Skins",
+      "to": "Character Skins"
+    },
+    {
+      "from": "Shop",
+      "to": "Shops"
+    },
+    {
+      "from": "Shovel Knight (Character)",
+      "to": "Shovel Knight"
+    },
+    {
+      "from": "Shovel Knight Character DLC",
+      "to": "Crypt of the NecroDancer: Shovel Knight Character DLC"
+    },
+    {
+      "from": "Shovel Knight DLC",
+      "to": "Crypt of the NecroDancer: Shovel Knight Character DLC"
+    },
+    {
+      "from": "Shovels",
+      "to": "Shovel"
+    },
+    {
+      "from": "Shrine",
+      "to": "Shrines"
+    },
+    {
+      "from": "Skeleton knight",
+      "to": "Skeleton Knight"
+    },
+    {
+      "from": "Skin",
+      "to": "Character Skins"
+    },
+    {
+      "from": "Skins",
+      "to": "Character Skins"
+    },
+    {
+      "from": "Soul",
+      "to": "Reaper"
+    },
+    {
+      "from": "Soundtrack",
+      "to": "Music"
+    },
+    {
+      "from": "Soundtracks",
+      "to": "Music"
+    },
+    {
+      "from": "Special:MyLanguage/Innate Peace",
+      "to": "Innate Peace"
+    },
+    {
+      "from": "Spells",
+      "to": "Spell"
+    },
+    {
+      "from": "Stone Golem",
+      "to": "Golem"
+    },
+    {
+      "from": "Stone golem",
+      "to": "Golem"
+    },
+    {
+      "from": "Strength-based damage",
+      "to": "Damage attributes"
+    },
+    {
+      "from": "Super Secret Shopkeeper",
+      "to": "Dungeon Master"
+    },
+    {
+      "from": "Supporter Upgrade",
+      "to": "Crypt of the NecroDancer: Supporter Upgrade"
+    },
+    {
+      "from": "Suzu (Supporter)",
+      "to": "Crypt of the NecroDancer: Supporter Upgrade"
+    },
+    {
+      "from": "Synchrony",
+      "to": "Crypt of the NecroDancer: SYNCHRONY"
+    },
+    {
+      "from": "SYNCHRONY",
+      "to": "Crypt of the NecroDancer: SYNCHRONY"
+    },
+    {
+      "from": "Synchrony DLC",
+      "to": "Crypt of the NecroDancer: SYNCHRONY"
+    },
+    {
+      "from": "Synthwave Cuts",
+      "to": "Girlfriend Records"
+    },
+    {
+      "from": "Taito",
+      "to": "Groove Coaster (Soundtrack)"
+    },
+    {
+      "from": "TC",
+      "to": "The Conductor"
+    },
+    {
+      "from": "Teh Urn",
+      "to": "Urn"
+    },
+    {
+      "from": "Teh urn",
+      "to": "Urn"
+    },
+    {
+      "from": "Template:-r",
+      "to": "Template:No redirect"
+    },
+    {
+      "from": "Template:A",
+      "to": "Template:Anchor"
+    },
+    {
+      "from": "Template:Amp",
+      "to": "Template:Amplified"
+    },
+    {
+      "from": "Template:Amplified DLC",
+      "to": "Template:Amplified"
+    },
+    {
+      "from": "Template:Amplified dlc",
+      "to": "Template:Amplified"
+    },
+    {
+      "from": "Template:Asset Mod",
+      "to": "Template:Pack"
+    },
+    {
+      "from": "Template:C",
+      "to": "Template:Character"
+    },
+    {
+      "from": "Template:C/doc",
+      "to": "Template:Character/doc"
+    },
+    {
+      "from": "Template:Cat redirect",
+      "to": "Template:Category redirect"
+    },
+    {
+      "from": "Template:Categ",
+      "to": "Template:Category link"
+    },
+    {
+      "from": "Template:Category",
+      "to": "Template:Category link"
+    },
+    {
+      "from": "Template:Char",
+      "to": "Template:Character"
+    },
+    {
+      "from": "Template:Character Skins",
+      "to": "Template:CharSkins"
+    },
+    {
+      "from": "Template:Cl",
+      "to": "Template:Category link"
+    },
+    {
+      "from": "Template:Coin",
+      "to": "Template:Gold"
+    },
+    {
+      "from": "Template:Coldsteel",
+      "to": "Template:Hatsune Miku"
+    },
+    {
+      "from": "Template:Crate-likes",
+      "to": "Template:Crate-like"
+    },
+    {
+      "from": "Template:Cratelike",
+      "to": "Template:Crate-like"
+    },
+    {
+      "from": "Template:Cratelikes",
+      "to": "Template:Crate-like"
+    },
+    {
+      "from": "Template:Cryptarena",
+      "to": "Template:CryptArena"
+    },
+    {
+      "from": "Template:Dice Trap",
+      "to": "Template:Dice trap"
+    },
+    {
+      "from": "Template:Disambig",
+      "to": "Template:Disambiguation"
+    },
+    {
+      "from": "Template:Dynamic Characters",
+      "to": "Template:DynChar"
+    },
+    {
+      "from": "Template:Dynchar",
+      "to": "Template:DynChar"
+    },
+    {
+      "from": "Template:Efn",
+      "to": "Template:Explanatory footnote"
+    },
+    {
+      "from": "Template:Emptycat",
+      "to": "Template:Empty category"
+    },
+    {
+      "from": "Template:Enemy heart",
+      "to": "Template:Enemy hearts"
+    },
+    {
+      "from": "Template:Enemy hearts int",
+      "to": "Template:Enemy hearts"
+    },
+    {
+      "from": "Template:Enemy Infobox",
+      "to": "Template:Enemy infobox"
+    },
+    {
+      "from": "Template:Enemybox",
+      "to": "Template:Enemy infobox"
+    },
+    {
+      "from": "Template:Further info",
+      "to": "Template:Further"
+    },
+    {
+      "from": "Template:Further information",
+      "to": "Template:Further"
+    },
+    {
+      "from": "Template:Goldman",
+      "to": "Template:Shovel Knight"
+    },
+    {
+      "from": "Template:I",
+      "to": "Template:Item"
+    },
+    {
+      "from": "Template:I/doc",
+      "to": "Template:Item/doc"
+    },
+    {
+      "from": "Template:Italics",
+      "to": "Template:Italic title"
+    },
+    {
+      "from": "Template:Item Infobox",
+      "to": "Template:Item infobox"
+    },
+    {
+      "from": "Template:Itembox",
+      "to": "Template:Item infobox"
+    },
+    {
+      "from": "Template:Level Editor",
+      "to": "Template:Editor"
+    },
+    {
+      "from": "Template:License BYG",
+      "to": "Template:License BraceYourselfGames"
+    },
+    {
+      "from": "Template:License BYG/doc",
+      "to": "Template:License BraceYourselfGames/doc"
+    },
+    {
+      "from": "Template:License cat",
+      "to": "Template:License category"
+    },
+    {
+      "from": "Template:License ND",
+      "to": "Template:License NecroDancer"
+    },
+    {
+      "from": "Template:License Necrodancer",
+      "to": "Template:License NecroDancer"
+    },
+    {
+      "from": "Template:Lowercase",
+      "to": "Template:Lowercase title"
+    },
+    {
+      "from": "Template:Lua Mod",
+      "to": "Template:Mod"
+    },
+    {
+      "from": "Template:M",
+      "to": "Template:Monster"
+    },
+    {
+      "from": "Template:M/doc",
+      "to": "Template:Monster/doc"
+    },
+    {
+      "from": "Template:Main article",
+      "to": "Template:Main"
+    },
+    {
+      "from": "Template:Miku",
+      "to": "Template:Hatsune Miku"
+    },
+    {
+      "from": "Template:Miniboss",
+      "to": "Template:Monster"
+    },
+    {
+      "from": "Template:Mod.io",
+      "to": "Template:Mod"
+    },
+    {
+      "from": "Template:Monster infobox",
+      "to": "Template:Enemy infobox"
+    },
+    {
+      "from": "Template:Nameable character infobox",
+      "to": "Template:Special character infobox"
+    },
+    {
+      "from": "Template:Nameable Enemy Infobox",
+      "to": "Template:Special enemy infobox"
+    },
+    {
+      "from": "Template:Nameable enemy infobox",
+      "to": "Template:Special enemy infobox"
+    },
+    {
+      "from": "Template:Nameable enemy infobox/doc",
+      "to": "Template:Special enemy infobox/doc"
+    },
+    {
+      "from": "Template:NecroEdit",
+      "to": "Template:Editor"
+    },
+    {
+      "from": "Template:No Redirect",
+      "to": "Template:No redirect"
+    },
+    {
+      "from": "Template:Not to be confused",
+      "to": "Template:Distinguish"
+    },
+    {
+      "from": "Template:Not to be confused with",
+      "to": "Template:Distinguish"
+    },
+    {
+      "from": "Template:Player heart",
+      "to": "Template:Player hearts"
+    },
+    {
+      "from": "Template:Player heart float",
+      "to": "Template:Player hearts float"
+    },
+    {
+      "from": "Template:Player hearts int",
+      "to": "Template:Player hearts"
+    },
+    {
+      "from": "Template:Player hearts int/doc",
+      "to": "Template:Player hearts/doc"
+    },
+    {
+      "from": "Template:Raw asset",
+      "to": "Template:Raw asset file"
+    },
+    {
+      "from": "Template:Redir",
+      "to": "Template:Redirect"
+    },
+    {
+      "from": "Template:Reflist",
+      "to": "Template:Reference list"
+    },
+    {
+      "from": "Template:Resource Pack",
+      "to": "Template:Pack"
+    },
+    {
+      "from": "Template:Rift",
+      "to": "Template:Supporter"
+    },
+    {
+      "from": "Template:S",
+      "to": "Template:Shrine"
+    },
+    {
+      "from": "Template:Seealso",
+      "to": "Template:See also"
+    },
+    {
+      "from": "Template:Sh",
+      "to": "Template:Shortcut"
+    },
+    {
+      "from": "Template:Shr",
+      "to": "Template:Shrine"
+    },
+    {
+      "from": "Template:Shrine Infobox",
+      "to": "Template:Shrine infobox"
+    },
+    {
+      "from": "Template:Shrinebox",
+      "to": "Template:Shrine infobox"
+    },
+    {
+      "from": "Template:SK",
+      "to": "Template:Shovel Knight"
+    },
+    {
+      "from": "Template:Special character infobox",
+      "to": "Template:Character infobox"
+    },
+    {
+      "from": "Template:Special character infobox/doc",
+      "to": "Template:Character infobox/doc"
+    },
+    {
+      "from": "Template:Special enemy infobox",
+      "to": "Template:Enemy infobox"
+    },
+    {
+      "from": "Template:Special enemy infobox/doc",
+      "to": "Template:Enemy infobox/doc"
+    },
+    {
+      "from": "Template:Str left",
+      "to": "Template:String left"
+    },
+    {
+      "from": "Template:Supporter Upgrade",
+      "to": "Template:Supporter"
+    },
+    {
+      "from": "Template:Sync",
+      "to": "Template:Synchrony"
+    },
+    {
+      "from": "Template:Synchrony DLC",
+      "to": "Template:Synchrony"
+    },
+    {
+      "from": "Template:Synchrony dlc",
+      "to": "Template:Synchrony"
+    },
+    {
+      "from": "Template:Template",
+      "to": "Template:Template link"
+    },
+    {
+      "from": "Template:Template Shortcut",
+      "to": "Template:Template shortcut"
+    },
+    {
+      "from": "Template:The Urn",
+      "to": "Template:Teh Urn"
+    },
+    {
+      "from": "Template:Tl",
+      "to": "Template:Template link"
+    },
+    {
+      "from": "Template:Tsh",
+      "to": "Template:Template shortcut"
+    },
+    {
+      "from": "Template:Underscore",
+      "to": "Template:Underscore title"
+    },
+    {
+      "from": "Template:Versus",
+      "to": "Template:CryptArena"
+    },
+    {
+      "from": "Template:W",
+      "to": "Template:Weapon"
+    },
+    {
+      "from": "Template:W/doc",
+      "to": "Template:Weapon/doc"
+    },
+    {
+      "from": "Template:Workshop",
+      "to": "Template:Pack"
+    },
+    {
+      "from": "TGL",
+      "to": "The Golden Lute"
+    },
+    {
+      "from": "The Lamb",
+      "to": "Marv"
+    },
+    {
+      "from": "The lamb",
+      "to": "Marv"
+    },
+    {
+      "from": "The Melody Mixes",
+      "to": "A Rival"
+    },
+    {
+      "from": "The Mummy",
+      "to": "The Mommy"
+    },
+    {
+      "from": "The Necrodancer",
+      "to": "The NecroDancer"
+    },
+    {
+      "from": "The Synthwave Cuts",
+      "to": "Girlfriend Records"
+    },
+    {
+      "from": "The Urn",
+      "to": "Urn"
+    },
+    {
+      "from": "The urn",
+      "to": "Urn"
+    },
+    {
+      "from": "Tommy '86",
+      "to": "Girlfriend Records"
+    },
+    {
+      "from": "Torches",
+      "to": "Torch"
+    },
+    {
+      "from": "Trap",
+      "to": "Traps"
+    },
+    {
+      "from": "Trap Lore",
+      "to": "Codex"
+    },
+    {
+      "from": "Trigger",
+      "to": "Triggers"
+    },
+    {
+      "from": "Types of Damage",
+      "to": "Damage attributes"
+    },
+    {
+      "from": "Uncle Eli",
+      "to": "Eli"
+    },
+    {
+      "from": "Urf",
+      "to": "Earth Spell"
+    },
+    {
+      "from": "Urns",
+      "to": "Urn"
+    },
+    {
+      "from": "User talk:Aismallard/",
+      "to": "User talk:Aismallard"
+    },
+    {
+      "from": "User:Aismallard/",
+      "to": "User:Aismallard"
+    },
+    {
+      "from": "User:Marukyu/Sandbox/Template:API",
+      "to": "Template:API"
+    },
+    {
+      "from": "User:Ocre307/sandbox/Blademaster",
+      "to": "Blademaster"
+    },
+    {
+      "from": "User:Ocre307/sandbox/Cauldron",
+      "to": "Cauldron"
+    },
+    {
+      "from": "User:Ocre307/sandbox/Leprechaun",
+      "to": "Leprechaun"
+    },
+    {
+      "from": "User:Thea(ND)/sandbox/Dynachar",
+      "to": "Dynamic Characters"
+    },
+    {
+      "from": "User:Thea(ND)/sandbox/Template:Monster",
+      "to": "Fun:Names:Template:Monster"
+    },
+    {
+      "from": "V3",
+      "to": "Version 3"
+    },
+    {
+      "from": "Vault",
+      "to": "Room types"
+    },
+    {
+      "from": "Vocaloid",
+      "to": "Hatsune Miku (Soundtrack)"
+    },
+    {
+      "from": "Wall",
+      "to": "Walls"
+    },
+    {
+      "from": "Wall Spider",
+      "to": "Spider"
+    },
+    {
+      "from": "Warlocks",
+      "to": "Warlock"
+    },
+    {
+      "from": "Weapon",
+      "to": "Weapons"
+    },
+    {
+      "from": "Weapon damage",
+      "to": "Damage attributes"
+    },
+    {
+      "from": "Weapon of Uncertainty",
+      "to": "Shrine of Uncertainty"
+    },
+    {
+      "from": "Weekly",
+      "to": "Weekly Challenge"
+    },
+    {
+      "from": "Weekly challenge",
+      "to": "Weekly Challenge"
+    },
+    {
+      "from": "Weekly Challenges",
+      "to": "Weekly Challenge"
+    },
+    {
+      "from": "Weekly challenges",
+      "to": "Weekly Challenge"
+    },
+    {
+      "from": "White skeleton",
+      "to": "Skeleton"
+    },
+    {
+      "from": "White Skeleton",
+      "to": "Skeleton"
+    },
+    {
+      "from": "Wind Mage",
+      "to": "Skeleton Mage"
+    },
+    {
+      "from": "Yellow skeleton",
+      "to": "Skeleton"
+    },
+    {
+      "from": "Yellow Skeleton",
+      "to": "Skeleton"
+    },
+    {
+      "from": "Yodel Eclipse of the Heart",
+      "to": "Nicolas Daoust"
+    },
+    {
+      "from": "Zad",
+      "to": "Beastmaster"
+    },
+    {
+      "from": "Zaddy",
+      "to": "Beastmaster"
+    },
+    {
+      "from": "Zuntata",
+      "to": "Groove Coaster (Soundtrack)"
+    },
+    {
+      "from": "Zweihander",
+      "to": "Zweihänder"
+    }
+  ],
+  "categoryIndexFile": "necrodancer_wiki_categories.json",
+  "categoryIndexBytes": 250694,
+  "categoryIndexSha256": "b6b9e34ee0bbf957a96330ce2c32924c0077a6fbc901becd0c081b3f77f670ad",
+  "categoryCount": 77,
+  "categoryMemberEdges": 2354,
+  "wikiStatistics": {
+    "pages": 2785,
+    "articles": 504,
+    "edits": 11633,
+    "images": 1373,
+    "users": 419,
+    "activeusers": 4,
+    "admins": 7,
+    "jobs": 0
+  },
+  "pagesFile": "necrodancer_wiki_pages.jsonl.gz",
+  "pagesBytes": 877543,
+  "pagesSha256": "9d9bfa971f32dd2998b5598ea9a8f689126cd24d5c470e537ce2ac454d0ab55b",
+  "totalTextChars": 2837625,
+  "license": {
+    "url": "",
+    "text": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  },
+  "partial": false,
+  "evidenceStatus": "Official-certified first-hand NecroDancer Wiki (user-confirmed 2026-12-18); for API signatures the Synchrony API manual remains the precise contract.",
+  "note": "Official-certified NecroDancer Wiki text snapshot; search offline with scripts/wiki.py."
+}

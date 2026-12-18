@@ -1,0 +1,40 @@
+# 变更日志
+
+[English](CHANGELOG.md) · **简体中文**
+
+本仓库是 NecroDancer Modding Skill 的公开 GitHub 分发。实际运行的 Skill 在 [../skills/necrodancer-modding/](../skills/necrodancer-modding/)；这里记录整个 Skill 及其证据基础的版本变化。
+
+## 0.15.0 — 2026-12-18
+
+- 新增面向 Agent 的 references/necrodancer-mcp.md：已验收的 NecroMCP v0.2.0 接口（14 个工具）、暂停安全循环、失败处理、架构与范围限制；同时补上 SKILL.md 路由与快照元数据。
+- 公开仓库重新布局：运行时 Skill 移到 skills/necrodancer-modding/，新增中英文详细 README、许可证、变更日志与贡献指南。
+- 此快照最后一次验证结果：工作区 79 个 Markdown 文件、Skill 内 77 个 Markdown 文件、773 条链接、0 条断链；13 个 Python 脚本可解析；description 491/500 字符；56 个主题全部有内容。
+
+## 0.14.0 — 2026-12-18
+
+- 路径优先：SKILL.md 的第一条命令是 source.py where；仓库不附带机器专属路径。
+- 把只给维护者的手册从运行时 Skill 移到私有项目的 AGENTS.md。
+- 新增官方开发者 Marukyu 的 Drift、HyperRando、RC 三篇模组研究；28 个主题页加入官方模组例子笔记。
+
+## 0.13.0 — 2026-12-18
+
+- source.py 增加本机路径自动发现：环境变量覆盖 → 已保存缓存 → 自动发现（用户数据目录、Steam 库、appmanifest_247080.acf、游戏 exe 和 log）。
+- 移除被版本控制的 local_paths.json；`where --write` 现在写到被 git 忽略的缓存。
+
+## 0.12.0 — 2026-12-18
+
+- 新增 reference 分类索引和第一个 git 仓库快照。
+- 明确规则：先扩展现有文档的 owner，再考虑新建文件。
+
+## 0.11.0 — 2026-12-18
+
+- 接入 Aftertone 的实机反馈：settings/组件坑、代码模板、preflight_mod.py 和 enable_diagnostic.py。
+- 为已知坏样本增加静态校验。
+
+## 0.10.0 及更早 — 2026-12-18
+
+- 完成来自 Wiki 分类的 56 个主题地图（全部有带来源的页面）。
+- 加入官方认证的 Wiki 全站快照（2,283 页）、分类索引、分节查询和两篇社区指南消化。
+- 建立四层离线资料查询、路径 helper、道具配方，以及文件系统 Skill 布局。
+
+> 文档增加后数字会变化；权威的快照元数据在 [../skills/necrodancer-modding/data/snapshot.json](../skills/necrodancer-modding/data/snapshot.json)。

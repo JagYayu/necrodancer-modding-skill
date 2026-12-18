@@ -1,0 +1,386 @@
+{
+  "schema": 1,
+  "gameVersion": "4.2.1-b5713",
+  "snapshotDate": "2026-12-18",
+  "taxonomySource": "NecroDancer Wiki Modding navigation as supplied by the user in m01781 (2026-12-18); labels copied verbatim, not fetched from wiki",
+  "coverageLegend": {
+    "planned": "reserved slot; no verified notes yet",
+    "seeded": "links to verified starter material elsewhere; not full coverage",
+    "partial": "this page has some source-cited notes and known gaps",
+    "covered": "maintained topic page covers this taxonomy entry to the current snapshot"
+  },
+  "groups": [
+    {
+      "id": "game-content",
+      "title": "Game content",
+      "topics": [
+        {
+          "title": "Characters",
+          "slug": "characters",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "Items",
+          "slug": "items",
+          "coverage": "covered",
+          "seed_refs": [
+            "new-item.md",
+            "item-lifecycle.md"
+          ]
+        },
+        {
+          "title": "Spells",
+          "slug": "spells",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "Enemies",
+          "slug": "enemies",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "Bosses",
+          "slug": "bosses",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "Shrines",
+          "slug": "shrines",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "Traps",
+          "slug": "traps",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "Tiles",
+          "slug": "tiles",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "Zones",
+          "slug": "zones",
+          "coverage": "covered",
+          "seed_refs": []
+        }
+      ]
+    },
+    {
+      "id": "game-mechanics",
+      "title": "Game mechanics",
+      "topics": [
+        {
+          "title": "Movement",
+          "slug": "movement",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "Damage",
+          "slug": "damage",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "Attackability",
+          "slug": "attackability",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "Teams",
+          "slug": "teams",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "Collision",
+          "slug": "collision",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "Kill credit",
+          "slug": "kill-credit",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "Activation",
+          "slug": "activation",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "Tangibility",
+          "slug": "tangibility",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "Visibility",
+          "slug": "visibility",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "Lighting",
+          "slug": "lighting",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "Perspective",
+          "slug": "perspective",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "Segments",
+          "slug": "segments",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "Status effects",
+          "slug": "status-effects",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "Spectating",
+          "slug": "spectating",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "Tempo changes",
+          "slug": "tempo-changes",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "Level completion",
+          "slug": "level-completion",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "Item pools",
+          "slug": "item-pools",
+          "coverage": "covered",
+          "seed_refs": [
+            "new-item.md"
+          ]
+        },
+        {
+          "title": "Item bans",
+          "slug": "item-bans",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "Level generation",
+          "slug": "level-generation",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "Extra modes",
+          "slug": "extra-modes",
+          "coverage": "covered",
+          "seed_refs": []
+        }
+      ]
+    },
+    {
+      "id": "technical-concepts",
+      "title": "Technical concepts",
+      "topics": [
+        {
+          "title": "Lua",
+          "slug": "lua",
+          "coverage": "covered",
+          "seed_refs": [
+            "scripting-contract.md"
+          ]
+        },
+        {
+          "title": "Entities",
+          "slug": "entities",
+          "coverage": "covered",
+          "seed_refs": [
+            "scripting-contract.md"
+          ]
+        },
+        {
+          "title": "Components",
+          "slug": "components",
+          "coverage": "covered",
+          "seed_refs": [
+            "scripting-contract.md"
+          ]
+        },
+        {
+          "title": "Events",
+          "slug": "events",
+          "coverage": "covered",
+          "seed_refs": [
+            "scripting-contract.md"
+          ]
+        },
+        {
+          "title": "Settings",
+          "slug": "settings",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "Enumerations",
+          "slug": "enumerations",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "HUD",
+          "slug": "hud",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "Menus",
+          "slug": "menus",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "Level editor",
+          "slug": "level-editor",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "Multiplayer",
+          "slug": "multiplayer",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "Networking",
+          "slug": "networking",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "Synchronization",
+          "slug": "synchronization",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "Input",
+          "slug": "input",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "Actions",
+          "slug": "actions",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "Beatmap",
+          "slug": "beatmap",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "Run summary",
+          "slug": "run-summary",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "Replays",
+          "slug": "replays",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "Instant replays",
+          "slug": "instant-replays",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "Fast forward",
+          "slug": "fast-forward",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "Multi-room servers",
+          "slug": "multi-room-servers",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "Timing",
+          "slug": "timing",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "Audio",
+          "slug": "audio",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "Rendering",
+          "slug": "rendering",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "Animations",
+          "slug": "animations",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "Filters",
+          "slug": "filters",
+          "coverage": "covered",
+          "seed_refs": [
+            "scripting-contract.md"
+          ]
+        },
+        {
+          "title": "Interoperability",
+          "slug": "interoperability",
+          "coverage": "covered",
+          "seed_refs": []
+        },
+        {
+          "title": "Debugging",
+          "slug": "debugging",
+          "coverage": "covered",
+          "seed_refs": [
+            "troubleshooting.md",
+            "live-reload.md"
+          ]
+        }
+      ]
+    }
+  ]
+}

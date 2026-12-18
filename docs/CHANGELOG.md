@@ -1,0 +1,40 @@
+# Changelog
+
+**English** · [简体中文](CHANGELOG_ZhCn.md)
+
+This repository is the public GitHub distribution of the NecroDancer Modding Skill. The runtime package lives in [../skills/necrodancer-modding/](../skills/necrodancer-modding/); these notes describe releases of the whole skill and its evidence base.
+
+## 0.15.0 — 2026-12-18
+
+- Added the runtime-facing references/necrodancer-mcp.md: accepted NecroMCP v0.2.0 interface (14 tools), pause-safe loop, failure handling, architecture and scope limits; added a SKILL.md route and snapshot metadata.
+- Public repository restructured: runtime skill moved to skills/necrodancer-modding/, detailed English/Chinese README, licence, changelog, contributor notes.
+- Last validator at this snapshot: 79 Markdown files in the working tree, 77 skill Markdown files, 773 links, 0 broken; 13 Python scripts parse; description 491/500 chars; 56 topics covered.
+
+## 0.14.0 — 2026-12-18
+
+- Path-first onboarding: SKILL.md begins with source.py where; no machine paths are shipped.
+- Moved maintainer-only handbooks out of the runtime skill into the private project AGENTS.md.
+- Added official-developer mod studies for Drift, HyperRando and RC; official-mod example notes now appear on 28 topic pages.
+
+## 0.13.0 — 2026-12-18
+
+- Per-machine path discovery in source.py: environment override → saved cache → discovery of user-data folders, Steam libraries, appmanifest_247080.acf, game exe and log.
+- Removed the tracked local_paths.json; where --write now writes a gitignored cache.
+
+## 0.12.0 — 2026-12-18
+
+- Added the reference category index and the first git repository snapshot.
+- Clarified the rule: extend an existing documentation owner before adding a new file.
+
+## 0.11.0 — 2026-12-18
+
+- Integrated field feedback from Aftertone: settings/component pitfalls, code templates, preflight_mod.py and enable_diagnostic.py.
+- Added static validation against a known-bad fixture.
+
+## 0.10.0 and earlier — 2026-12-18
+
+- Completed the 56-topic wiki-derived map (all topics source-cited).
+- Added the official-certified wiki snapshot (2,283 pages), category index, section-level lookups and two community-guide digests.
+- Built the four offline lookup layers, the path helpers, the item recipe and the filesystem skill layout.
+
+> Counts may change as documentation is added. The authoritative snapshot metadata is [../skills/necrodancer-modding/data/snapshot.json](../skills/necrodancer-modding/data/snapshot.json).
