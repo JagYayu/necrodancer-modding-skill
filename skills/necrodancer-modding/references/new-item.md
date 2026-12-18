@@ -122,12 +122,13 @@ An item with no pool is a valid entity but will not randomly appear. Components 
 - [ ] Component names/fields match docs/Lua and the slot enum; no nil indexing errors.
 - [ ] Sprite file exists at the exact resource path and the texture is correct; no path/absolute-path mistake.
 - [ ] Every wanted pool has positive tier weights; no pool carries an old template chance by accident.
+- [ ] Any new gameplay logic preserves multiplayer and replay determinism (snapshot state, game RNG, ordered iteration, in-turn mutation), unless the user explicitly waived it — see [the desync checklist](topics/technical-concepts/synchronization.md#desync-checklist--yukas-field-notes-2023-04-29).
 - [ ] Log shows the print / no script error; if possible the item is observed in-game.
 - [ ] State clearly which claims are source-reviewed and which are game-observed.
 
 ## 6. When you need new behavior
 
-Start with existing components and events. If none fits, register an event handler (scripting-contract.md), e.g. use an entity-filtered event for one item rather than polling every frame. Search existing mods with `source.py search` (mods/) and docs event pages first. Prefer a small, reversible handler with a clear guard over copying an entire mod system.
+Start with existing components and events. If none fits, register an event handler (scripting-contract.md), e.g. use an entity-filtered event for one item rather than polling every frame. Search existing mods with `source.py search` (mods/) and docs event pages first. Prefer a small, reversible handler with a clear guard over copying an entire mod system. Any new gameplay logic must follow the **default determinism contract** in [synchronization.md](topics/technical-concepts/synchronization.md) unless the user explicitly waives it.
 
 Useful docs entry points:
 - `modules/necro.game.data.CustomEntities/` — template.item, extend, register.

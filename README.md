@@ -4,7 +4,7 @@
 
 **A source-grounded, offline Agent Skill for Crypt of the NecroDancer + Synchrony modding.**
 
-[![Version](https://img.shields.io/badge/version-0.15.0-2563eb.svg)](docs/CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-0.16.0-2563eb.svg)](docs/CHANGELOG.md)
 [![Game snapshot](https://img.shields.io/badge/game%20snapshot-v4.2.1--b5713-2d79c7.svg)](#snapshot-and-evidence)
 [![License](https://img.shields.io/badge/license-WTFPL-16a34a.svg)](LICENSE)
 [![Agent Skills](https://img.shields.io/badge/Agent%20Skills-SKILL.md-8b5cf6.svg)](skills/necrodancer-modding/SKILL.md)
@@ -63,6 +63,7 @@ DSH also scans `.agents/skills` and the user-level skill directories. Other Agen
   - the official-certified NecroDancer Wiki dictionary — **2,283 pages**, **503 aliases**, **77 categories**.
 - **A 56-topic map** covering the modding taxonomy: 9 game-content topics, 20 game-mechanics topics and 27 technical-concepts topics. Every topic has a source-cited page. The map is a router; each page records its own evidence boundary and open questions.
 - **Task-shaped guides** for adding an item, the item lifecycle, the scripting contract, loading events, filters, components, pools, weapon-shape sprites, live reload, preflight checks and troubleshooting.
+- **Determinism by default:** unless the user explicitly waives it, gameplay-affecting changes must preserve frame-synchronized multiplayer and replay behavior. A source-cited **desync checklist** from yuka's 2023 field notes covers iteration order, RNG, client-local state and in-turn mutation ([synchronization.md](skills/necrodancer-modding/references/topics/technical-concepts/synchronization.md)).
 - **A worked item recipe** ([references/new-item.md](skills/necrodancer-modding/references/new-item.md)) that starts from a namespace and sprite and ends with a loadable Lua item and log checks. The first version of this recipe was mounted, registered and spawned in a real game run; its numbers and drop rates were not measured.
 - **Three long-form architecture studies** of official developer Marukyu's mods: Drift (real-time-feeling turn action cars), HyperRando (schema randomisation), and RC (an in-engine UI and network-sync talk). These are **static source reviews, not API contracts**.
 - **NecroMCP usage notes** for the optional local single-player bridge: a pause-safe 9-step loop, the 14 tool names, failure handling and limits such as "a timeout is not a retry signal".
@@ -128,7 +129,7 @@ These are the 15 top-level runtime references plus the index of the official-mod
 | [official-mod-studies/index.md](skills/necrodancer-modding/references/official-mod-studies/index.md) | Comparison and boundaries for the Drift / HyperRando / RC static studies |
 | [new-item.md](skills/necrodancer-modding/references/new-item.md) | End-to-end first item: mod.json, Lua, sprite, pools, install, verify |
 | [item-lifecycle.md](skills/necrodancer-modding/references/item-lifecycle.md) | Item kinds, schema hooks and the item function lifecycle |
-| [modding-walkthrough.md](skills/necrodancer-modding/references/modding-walkthrough.md) | Distilled community-guide digest with corrections: handlers, filters, RNG, pools, lobbies |
+| [modding-walkthrough.md](skills/necrodancer-modding/references/modding-walkthrough.md) | Community-guide digest with corrections (Danizk0, DoubleStar and yuka): handlers, filters, RNG, pools, lobbies, schema markers |
 | [weapon-template-sprites.md](skills/necrodancer-modding/references/weapon-template-sprites.md) | Split-template workflow for custom weapon-shape sprite art |
 | [scripting-contract.md](skills/necrodancer-modding/references/scripting-contract.md) | Load-time vs run-time, handler/filter contracts, ECS, namespace and script loading |
 | [live-reload.md](skills/necrodancer-modding/references/live-reload.md) | Edit-while-running workflow, debug console, logs and persistence |
@@ -181,7 +182,7 @@ No engine binary is bundled. The dump contains Lua scripts and game data, not th
 ## Contributing and feedback
 
 - Found a wrong API name, a missing field, a broken citation or a bad recipe? Open an issue with the **exact file and line**, the page/section, the game version, and (if possible) the documentation or Lua source that proves it.
-- Small fixes are welcome as pull requests. Keep the evidence label accurate: `game-observed` only with a log/screenshot, `source-reviewed` with a citation, and `user-reported-unverified` where a claim is not yet checked.
+- Corrections, new references, standalone skills and pull requests are welcome; start with [CONTRIBUTING.md](CONTRIBUTING.md). Keep the evidence label accurate: `game-observed` only with a log/screenshot, `source-reviewed` with a citation, and `user-reported-unverified` where a claim is not yet checked.
 - Do not add engine guesses or model memory as fact. Do not paste a huge document into a context file — add a pointer to the right data layer.
 - For new system knowledge, prefer an existing topic page over a new top-level file. If you add a top-level reference, update SKILL.md's router and the snapshot metadata.
 

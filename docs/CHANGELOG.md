@@ -4,6 +4,13 @@
 
 This repository is the public GitHub distribution of the NecroDancer Modding Skill. The runtime package lives in [../skills/necrodancer-modding/](../skills/necrodancer-modding/); these notes describe releases of the whole skill and its evidence base.
 
+## 0.16.0 — 2026-12-19
+
+- Added the **default determinism contract**: unless the user explicitly waives it, gameplay-affecting changes must preserve frame-synchronized multiplayer and replay behavior.
+- Added a source-cited **desync checklist** distilled from yuka's 2023-04-29 field notes and integrated her community guide (Glowy Skeleton, schema/filter markers, `customAnimation`, turn processing, debugging notes) into the community-guide digest; snapshot provenance and hashes updated.
+- Contribution policy clarified: this skill repository welcomes corrections, new references, new standalone skills and pull requests. NecroMCP is separately maintained and does not accept pull requests.
+- Documentation checked and revalidated for this snapshot.
+
 ## 0.15.0 — 2026-12-18
 
 - Added the runtime-facing references/necrodancer-mcp.md: accepted NecroMCP v0.2.0 interface (14 tools), pause-safe loop, failure handling, architecture and scope limits; added a SKILL.md route and snapshot metadata.

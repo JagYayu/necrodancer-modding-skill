@@ -4,7 +4,7 @@
 
 **面向《节奏地牢》（Crypt of the NecroDancer）+ Synchrony 模组开发的离线、有据可查的 Agent Skill。**
 
-[![版本](https://img.shields.io/badge/version-0.15.0-2563eb.svg)](docs/CHANGELOG_ZhCn.md)
+[![版本](https://img.shields.io/badge/version-0.16.0-2563eb.svg)](docs/CHANGELOG_ZhCn.md)
 [![游戏快照](https://img.shields.io/badge/game%20snapshot-v4.2.1--b5713-2d79c7.svg)](#快照与证据)
 [![许可证](https://img.shields.io/badge/license-WTFPL-16a34a.svg)](LICENSE)
 [![Agent Skills](https://img.shields.io/badge/Agent%20Skills-SKILL.md-8b5cf6.svg)](skills/necrodancer-modding/SKILL.md)
@@ -63,6 +63,7 @@ DSH 也会扫描 `.agents/skills` 以及用户级 Skill 目录。其他 Agent Sk
   - 官方认证的 NecroDancer Wiki 字典——**2,283 个页面**、**503 个别名**、**77 个分类**。
 - **56 个主题的索引**：9 个游戏内容、20 个游戏机制、27 个技术概念。每个主题都有带来源引用的页面。这个索引只是路由器；每页都写清自己的证据边界和未解决的问题。
 - **按任务组织的指南**：新增道具、道具有寿命周期、脚本契约、加载时机与事件、过滤器、组件、道具池、武器形状贴图、热重载、静态自检和排错。
+- **默认确定性契约**：只要用户没有明确豁免，任何影响玩法的改动都必须保持帧同步多人游戏与回放行为的确定性。新增的 **desync 检查清单**（来自 yuka 2023 年实战笔记，逐条给出源码引用）涵盖遍历顺序、RNG、仅本地状态与 in-turn 写入（[synchronization.md](skills/necrodancer-modding/references/topics/technical-concepts/synchronization.md)）。
 - **一份实际跑过的道具配方**（[references/new-item.md](skills/necrodancer-modding/references/new-item.md)）：从命名空间、贴图一直写到可加载的 Lua 道具和日志检查。第一版配方在真实游戏里做过挂载、注册和生成；数值效果与掉率没有逐项实测。
 - **三篇长篇架构研究**：Marukyu 的官方模组 Drift（像即时制、但底层是回合动作的汽车）、HyperRando（用 schema 随机化）、RC（引擎内 UI 与网络同步讲座）。这些是**静态读码，不是 API 契约**。
 - **NecroMCP 使用说明**：可选的本地单人桥接，包含暂停安全的九步循环、14 个工具名、失败处理和「超时不是重试信号」等限制。
@@ -128,7 +129,7 @@ skills/necrodancer-modding/  真正的 SKILL —— 只复制/安装这个目录
 | [official-mod-studies/index.md](skills/necrodancer-modding/references/official-mod-studies/index.md) | Drift / HyperRando / RC 三篇研究的对照与边界 |
 | [new-item.md](skills/necrodancer-modding/references/new-item.md) | 首个道具的端到端配方：mod.json、Lua、贴图、道具池、安装、验证 |
 | [item-lifecycle.md](skills/necrodancer-modding/references/item-lifecycle.md) | 道具种类、schema 钩子与 item 函数的生命周期 |
-| [modding-walkthrough.md](skills/necrodancer-modding/references/modding-walkthrough.md) | 社区指南消化与纠错：handler、filter、RNG、道具池、大厅 |
+| [modding-walkthrough.md](skills/necrodancer-modding/references/modding-walkthrough.md) | 社区指南消化与纠错（Danizk0、DoubleStar、yuka）：handler、filter、RNG、道具池、大厅、schema 标记 |
 | [weapon-template-sprites.md](skills/necrodancer-modding/references/weapon-template-sprites.md) | 用拆分模板制作自定义武器形状贴图的流程 |
 | [scripting-contract.md](skills/necrodancer-modding/references/scripting-contract.md) | 加载时 vs 运行时、handler/filter 契约、ECS、命名空间与脚本加载 |
 | [live-reload.md](skills/necrodancer-modding/references/live-reload.md) | 运行中修改、调试控制台、日志与持久化 |
@@ -181,7 +182,7 @@ Wiki 是带日期的、经官方认证的第一手机制、剧情和术语来源
 ## 参与贡献与反馈
 
 - 发现 API 名字写错、缺字段、引用失效或配方有问题？请开 issue，给出**确切的文件和行号**、页面/小节、游戏版本，最好再附上证明它的文档或 Lua 源码。
-- 欢迎小修复 PR。证据标签要保持诚实：有日志/截图才写 `game-observed`；有引用的写 `source-reviewed`；未经验证的主张写 `user-reported-unverified`。
+- 欢迎修正、新参考、独立 skill 与 PR，先看 [CONTRIBUTING_ZhCn.md](CONTRIBUTING_ZhCn.md)。证据标签要保持诚实：有日志/截图才写 `game-observed`；有引用的写 `source-reviewed`；未经验证的主张写 `user-reported-unverified`。
 - 不要把引擎猜测或模型记忆当成事实。不要把大段文档贴进上下文文件——给出正确数据层的指针即可。
 - 新增系统知识时，优先补已有的主题页，而不是另开顶层文件。若确实新增顶层 reference，请同步更新 SKILL.md 的路由和快照元数据。
 

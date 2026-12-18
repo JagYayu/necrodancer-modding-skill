@@ -4,6 +4,13 @@
 
 本仓库是 NecroDancer Modding Skill 的公开 GitHub 分发。实际运行的 Skill 在 [../skills/necrodancer-modding/](../skills/necrodancer-modding/)；这里记录整个 Skill 及其证据基础的版本变化。
 
+## 0.16.0 — 2026-12-19
+
+- 加入**默认确定性契约**：除非用户明确豁免，否则任何影响玩法的改动都必须保持帧同步多人游戏与回放行为的确定性。
+- 加入从 yuka 2023-04-29 实战笔记提炼的、带源码引用的 **desync 检查清单**；她的社区指南（Glowy Skeleton、schema/filter 标记、`customAnimation`、回合处理、调试说明）也已并入社区指南消化稿，并更新了快照来源与哈希。
+- 明确贡献政策：本 Skill 仓库欢迎修正、新参考、独立新 skill 与 PR；NecroMCP 独立维护，不接受 PR。
+- 本快照的文档已重新核对和验证。
+
 ## 0.15.0 — 2026-12-18
 
 - 新增面向 Agent 的 references/necrodancer-mcp.md：已验收的 NecroMCP v0.2.0 接口（14 个工具）、暂停安全循环、失败处理、架构与范围限制；同时补上 SKILL.md 路由与快照元数据。

@@ -25,6 +25,12 @@
 - **语言：** reference 文档以英文为工作语言；面向公众的 README 与贡献文档尽量提供简体中文版本。
 - 除非同时更新 `data/snapshot.json`（计数、哈希、日期）及来源说明，否则不要改快照压缩包。
 
+## 新 Skill 与较大的贡献
+
+欢迎在本仓库新增独立 skill：放在 `skills/<kebab-case-name>/SKILL.md`，自带需要的 references 与 scripts。请写清它何时应被加载、针对哪些游戏/Synchrony 版本、证据来自哪里，以及明确不覆盖什么。同时把它加入中英文 README 的文档地图；条件允许的话，提供中英双语版本。
+
+请让现有 skill 保持聚焦。通用的 NecroDancer 知识应补到它现有的 topic 页面，而不是再复制一个 skill。较大的改动或新 skill 在文字打磨前，也欢迎先开 issue 或 draft PR，说明任务、来源和验证方法。
+
 ## 开 PR 前的检查
 
 在仓库根目录运行：

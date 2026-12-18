@@ -40,6 +40,36 @@ Deterministic simulation, snapshot variables and their reset lifetimes, in-turn 
 4. Use ordered iteration, `Delay`, and turn timestamps for scheduling. Never use wall-clock timers, local music time, Beatmap or Focus to decide gameplay outcomes.
 5. For desync investigation, capture logs at the first mismatch; compare checksums and avoid mutating state from ticks, client messages or render. A deferral is a policy, not a fix for nondeterministic code.
 
+## Desync checklist — yuka's field notes (2023-04-29)
+
+**Default contract (project rule):** NecroDancer is frame-synchronized with rollback. Unless the user explicitly waives determinism, every gameplay-affecting change must preserve deterministic multiplayer networking and replay behavior. yuka's 2023-04-29 field list is a lead; the mechanism below was re-checked against the v4.2.1 docs + Lua on 2026-12-19 (static review, not a multiplayer run). The client-only exceptions apply only to code that cannot feed back into gameplay or snapshot state.
+
+| Avoid in gameplay / snapshot state | Use instead | Why (v4.2.1 evidence) |
+|---|---|---|
+| `pairs(t)` | `utils.sortedPairs(t)` for keyed tables; `ipairs` or a numeric `for` for sequences | Hash iteration order is not a contract. `utils.sortedPairs` copies and sorts the keys first (`scripts/system/utils/Utilities.lua:445-459`); docs: overview/#determinism. |
+| `math.random` | The game RNG: `rng.int`, `rng.range`, `rng.choice`, `rng.float`, or a dedicated channel | A client-local RNG cannot produce the same result on every peer. Docs: overview/#determinism; channel details in the RNG notes above. |
+| `playerList.getPlayerList()` for a gameplay loop | `for _, entity in ipairs(player.getPlayerEntities()) do` | The cached `getPlayerList()` result is filtered by the client-local `ownRoomID` (`scripts/necro/client/PlayerList.lua:21-34`), while `player.getPlayerEntities()` returns an ordered value list of the player entity cache (`scripts/necro/game/character/Player.lua:178-184`). |
+| `playerList.getLocalPlayerID()` / `playerList.isHost()` to decide gameplay | Carry the acting `playerID` through the action and decide from in-turn state; keep these helpers to UI/cosmetic code | Both read module-local client state (`PlayerList.lua:16-17,143-149`), so they may answer differently on each peer. |
+| Gameplay mutations from `event.tick` or menu/non-synced handlers | Register a custom system action at load time; mutate shared state only inside its callback | `customActions.registerSystemAction(args)` (with `args.id` and `args.callback`) returns two values: action id and a send function. The callback is wrapped in `event.turn` and fed from `ev.actionMap[id]` (`scripts/necro/game/data/CustomActions.lua:33-61,89-93`); sending goes through `gameInput.add(id, playerID, arg)` (`scripts/necro/client/Input.lua:242-256`). |
+| An `event.objectCheckAbility` handler that mutates without checking its context | Start with `if ev.client then return end`; keep the `ev.client` branch preview/cosmetic only | The event fires "locally or in-turn"; `ev.client` means it is a local client-side run and "should not alter game state" (docs: events/object/#event-objectCheckAbility). Source uses the guard in `scripts/necro/game/character/AutoCast.lua:205-227`, `ActionDelay.lua:74`, and `system/Ability.lua:116`. |
+
+**Queue intent, not just an outcome.** Register at load time, then send only deterministic plain-data arguments from the local/tick path. The turn callback re-reads shared state and makes the decision. Sketch (shape verified against source, not a game run):
+
+```lua
+local customActions = require "necro.game.data.CustomActions"
+
+local myActionID, queueMyAction = customActions.registerSystemAction({
+    id = "markTarget",
+    callback = function(playerID, args)
+        -- shared, deterministic mutation: runs inside event.turn
+    end,
+})
+
+-- Later, from a non-synced path: queueMyAction(playerID, {target = targetID})
+```
+
+Pure rendering/UI code may use locals, `math.random`, raycasts or other client-only state freely — but never let those results alter gameplay state, cooldowns, rewards, collision or snapshot data. The same discipline applies when a handler is triggered from a client message: ask whether that event is running in-turn before mutating.
+
 ## Minimal example
 
 ```lua
@@ -82,6 +112,7 @@ Source-shaped: `runVariable` resets with the run (`Snapshot.lua:74-100, 222-230`
 
 - Manual: overview/#networking-and-synchronization, #determinism, #in-turn-vs-out-of-turn, #snapshots, #rhythm, #rollback, #action-packets, #turn-simulation, #rollback-artifacts; modules/necro.client.Synchronizer/; modules/necro.game.system.Snapshot/#func-levelVariable, #func-loopVariable, #func-runVariable, #func-variable, #func-invariant; events/level/#event-levelLoopReset.
 - Lua: scripts/necro/game/system/Snapshot.lua:10-25, 62-100, 102-210, 212-230; scripts/necro/client/Synchronizer.lua:38-109, 135-158, 160-174, 255-308; scripts/necro/game/system/RNG.lua:16-48, 50-129, 131-141; scripts/system/utils/DynamicGlobal.lua:1-211.
-- Cross-check: [modding-walkthrough.md](../../modding-walkthrough.md) §7 (RNG), [Timing](timing.md), [Actions](actions.md), [Multiplayer](multiplayer.md).
+- Desync checklist: yuka, *NecroDancer Mod Guide* (2023-04-29), digested at [modding-walkthrough.md](../../modding-walkthrough.md) §9; docs: events/object/#event-objectCheckAbility, modules/necro.game.data.CustomActions/, modules/necro.client.Input/#func-add, modules/system.game.Entities/#func-entitiesWithComponents; Lua: `scripts/system/utils/Utilities.lua:445-459`; `scripts/necro/client/PlayerList.lua:16-34,143-149`; `scripts/necro/game/character/Player.lua:178-184`; `scripts/necro/game/data/CustomActions.lua:33-61,89-93`; `scripts/necro/client/Input.lua:242-256`; `scripts/necro/game/character/AutoCast.lua:205-227`; `scripts/necro/game/character/ActionDelay.lua:74`; `scripts/necro/game/system/Ability.lua:116`.
+- Cross-check: [modding-walkthrough.md](../../modding-walkthrough.md) §7 (RNG), §9 (yuka field checklist), [Timing](timing.md), [Actions](actions.md), [Multiplayer](multiplayer.md).
 
 Related: [Timing](timing.md) · [Actions](actions.md) · [Multiplayer](multiplayer.md) · [Topic index](../../topic-index.md)

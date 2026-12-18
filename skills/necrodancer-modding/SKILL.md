@@ -7,6 +7,8 @@ description: "Use for Crypt of the NecroDancer / Synchrony modding (v4.2.1-b5713
 
 **Scope:** Crypt of the NecroDancer with Synchrony, snapshot **v4.2.1-b5713** (2026-12-18). Do not trust model recall for API names, component fields, event names or defaults: look them up. The skill is offline.
 
+> **Default determinism contract:** unless the user explicitly waives it, every gameplay-affecting change must preserve deterministic multiplayer and replay behavior. NecroDancer is frame-synchronized with rollback: use snapshotted state, game RNG, ordered iteration and in-turn mutation. Start with [the desync checklist](references/topics/technical-concepts/synchronization.md#desync-checklist--yukas-field-notes-2023-04-29).
+
 ## START HERE — run path discovery first
 
 **Before the first source, install, or log command, run this once from the skill root:**
@@ -34,6 +36,7 @@ python "$skill/scripts/source.py" where
 | Edit while the game is running; read its log | [references/live-reload.md](references/live-reload.md) |
 | Read or act in a live local single-player run via NecroMCP (state/view, pause-safe steps, path/move, inventory, bomb, settings) | [references/necrodancer-mcp.md](references/necrodancer-mcp.md) |
 | Something fails, or you need a test recipe | [references/troubleshooting.md](references/troubleshooting.md) |
+| Any gameplay-affecting change, co-op/replay review, or suspected desync | [references/topics/technical-concepts/synchronization.md](references/topics/technical-concepts/synchronization.md) — default determinism contract + yuka field checklist |
 | Before saving: settings/component static checks, persistence, evidence levels | [references/preflight.md](references/preflight.md) → `scripts/preflight_mod.py`, `scripts/enable_diagnostic.py` |
 | Find a topic’s home, or see what is (not) covered yet | [references/topic-index.md](references/topic-index.md) |
 | Work on a system-level topic (settings, input, actions, replay, audio, rendering, networking…) | [references/technical-concepts.md](references/technical-concepts.md) → the linked topic page |
@@ -46,7 +49,7 @@ Official-mod architecture studies are static code review only (no game run): Hyp
 **NecroMCP (optional live-run bridge):** when the host exposes the 14 `necrodancer_*` MCP tools, use [references/necrodancer-mcp.md](references/necrodancer-mcp.md) for the safe loop and exact boundary. It is local single-player only; no multiplayer/replay claim, no start-run tool, and timeout does not mean retry. See the reference before calling any live action.
 
 
-Two official-liked mod.io community guides were distilled into [modding-walkthrough.md](references/modding-walkthrough.md) and [weapon-template-sprites.md](references/weapon-template-sprites.md). They carry exact applicability notes and corrections from a docs/Lua spot-check, not a full game test; treat the guide as a lead and cite the linked docs/source for API claims.
+Community guides are distilled into [modding-walkthrough.md](references/modding-walkthrough.md) — Danizk0's mod.io guide and yuka's Google Docs guide linked from the official docs — and [weapon-template-sprites.md](references/weapon-template-sprites.md) — DoubleStar. They carry exact applicability notes and corrections from a docs/Lua spot-check, not a full game test; treat the guide as a lead and cite the linked docs/source for API claims.
 
 ## Four lookup layers (use only the layer you need)
 
@@ -80,6 +83,7 @@ The manual proves the contract, the Lua shows behavior (and may expose more), an
 
 ## Non-negotiables
 
+- **Determinism by default.** Frame-synchronized simulation + rollback: unless the user explicitly waives determinism, every gameplay-affecting change must remain deterministic in multiplayer and replays. Snapshot state, use the game RNG, order iteration, and mutate gameplay only in-turn. Use the [synchronization desync checklist](references/topics/technical-concepts/synchronization.md) before changing gameplay logic.
 - **Evidence order:** official API contract → decompiled Lua → actual game run. Cite e.g. `modules/necro.game.data.CustomEntities/` or `scripts/necro/game/data/CustomEntities.lua:48-110`; never cite a file you did not read.
 - **Snapshot bound.** 4.2.1-b5713. There is **no C++ engine source**; binding headers are not implementation. If the installed version differs, say so and re-check.
 - **Load-time rule.** At top level you may initialize locals, `require`, read static module members and register handlers; do not access ECS/schema/live gameplay state or fire events there. See scripting-contract.md.

@@ -55,8 +55,8 @@
       "extractBytes": 117596,
       "extractSha256": "0e3f7a1b95d36a296d3380f6b3be660689590fce86b19387bdf61097817db219",
       "digest": "references/modding-walkthrough.md",
-      "digestBytes": 14953,
-      "digestSha256": "6f65ecb236bbe340f91ae6fc4c4bcc938981f433380426bab1c57c20af73d65e",
+      "digestBytes": 20425,
+      "digestSha256": "ee6417cb8aeec33ec4fd34d9dd0a073d50a1429c18c97bea59a3878c26711e54",
       "verification": "Spot-checked against docs and Lua on 2026-12-18; not fully game-tested.",
       "extractFile": "modio-introduction-synchrony-modding.extracted.md"
     },
@@ -76,9 +76,27 @@
       "digestSha256": "26a1c79e364ec557df8ea151f66dd34fc8929e31c2d7c831ab8402c30579c1aa",
       "verification": "Spot-checked against docs and Lua on 2026-12-18; not fully game-tested.",
       "extractFile": "modio-weapon-shapes-sprites.extracted.md"
+    },
+    {
+      "title": "How to make a simple NecroDancer mod (NecroDancer Mod Guide)",
+      "url": "https://docs.google.com/document/d/1xTo-_QDvhZRL0ov7uTy_-ay8QLK2yT3b0wIaf5EU6AM/edit?pli=1&tab=t.0",
+      "author": "yuka",
+      "fetchedAt": "2026-12-17T18:08:42.885Z",
+      "pageSaysUpdated": "2023-04-29",
+      "sourceType": "Google Docs community guide, linked from the official Synchrony docs landing page",
+      "extractBytes": 27554,
+      "extractSha256": "a4448e8311a51a0ccd4288d360cc5e194406291a277cb199258288f425d85dfb",
+      "digest": "references/modding-walkthrough.md",
+      "digestBytes": 20425,
+      "digestSha256": "ee6417cb8aeec33ec4fd34d9dd0a073d50a1429c18c97bea59a3878c26711e54",
+      "verification": "Spot-checked against docs and Lua on 2026-12-19; not fully game-tested.",
+      "extractFile": "yuka-necrodancer-mod-guide.extracted.txt",
+      "htmlCaptureFile": "research/synchrony/gdoc-guide.html",
+      "htmlCaptureBytes": 502276,
+      "htmlCaptureSha256": "4a5b0e83a04a0342328238687e587c40cb17d55021d5aa738d8374111ece1dfb"
     }
   ],
-  "communityGuideNote": "Two official-liked (user-confirmed) mod.io community guides were distilled on 2026-12-18: see references/modding-walkthrough.md and references/weapon-template-sprites.md. They are leads, not the API contract; each digest marks source-checked corrections and untested claims. Original extracts remain in project research/sources/.",
+  "communityGuideNote": "Danizk0's and DoubleStar's official-liked (user-confirmed) mod.io community guides, plus yuka's Google Docs guide linked from the official Synchrony docs landing page, were distilled on 2026-12-18..19: see references/modding-walkthrough.md and references/weapon-template-sprites.md. They are leads, not the API contract; each digest marks source-checked corrections and untested claims. Original extracts remain in project research/sources/.",
   "topicResearch": {
     "version": "v0.10.0",
     "topics": 56,
@@ -181,7 +199,7 @@
       }
     ],
     "topicEvidencePages": 28,
-    "topicPageCharsAfter": 649356,
+    "topicPageCharsAfter": 653940,
     "boundary": "All three Marukyu mods are official-developer community mods, not engine source. Private full study records were kept in research/official-mod-studies (not shipped); the skill pages are curated source-cited distillation.",
     "indexSha256": "8db59e778720ee3bb3d9d79495d34c4f8f472724796cdb24ce6866657e31ae76",
     "indexBytes": 8085
