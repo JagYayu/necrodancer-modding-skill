@@ -37,7 +37,7 @@ from pathlib import Path
 SCRIPT_DIR = Path(__file__).resolve().parent
 if str(SCRIPT_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPT_DIR))
-from sectiontext import parse_sections, find_sections
+from sectiontext import parse_sections, find_sections, heading_titles
 
 HERE = Path(__file__).resolve().parent.parent
 DATA = HERE / "data"
@@ -67,12 +67,9 @@ def load_category_index():
 
 
 def load_pages():
-    pages = []
+    loads = json.loads
     with gzip.open(PAGES_FILE, "rt", encoding="utf-8") as f:
-        for line in f:
-            if line.strip():
-                pages.append(json.loads(line))
-    return pages
+        return [loads(line) for line in f if line.strip()]
 
 
 def flat(s: str) -> str:
@@ -118,9 +115,7 @@ def best_section(text: str, rx: re.Pattern):
     scored = []
     for sec in parse_sections(text):
         heading_hit = bool(rx.search(sec["title"]))
-        sub = text[sec["start"]:sec["end"]]
-        count = sum(1 for _ in rx.finditer(sub))
-        if heading_hit or count:
+        if heading_hit or rx.search(text[sec["start"]:sec["end"]]):
             scored.append((0 if heading_hit else 1, sec["chars"], sec["start"], sec))
     if not scored:
         return None
@@ -147,7 +142,6 @@ def cmd_search(args) -> int:
         ah = [a for a in by_target.get(title.casefold(), []) if rx.search(a)]
         if not (th or bh or ah):
             continue
-        sec = best_section(body, rx) if bh else None
         score = 0
         if title.casefold() == q:
             score += 500
@@ -159,11 +153,18 @@ def cmd_search(args) -> int:
             score += 30
         if bh:
             score += 20 + min(40, 3 * sum(1 for _ in rx.finditer(body)))
-        if sec is not None and rx.search(sec["title"]):
-            score += 15
-        scored.append((score, r, bh, ah, sec))
+            heading_hit = any(rx.search(heading) for heading in heading_titles(body))
+            if not heading_hit and rx.search("(lead)"):
+                # Only the synthetic level-0 heading can add the title bonus
+                # without a real heading match; resolve that rare case exactly.
+                lead_sec = best_section(body, rx)
+                heading_hit = lead_sec is not None and bool(rx.search(lead_sec["title"]))
+            if heading_hit:
+                score += 15
+        scored.append((score, r, bh, ah))
     scored.sort(key=lambda x: (-x[0], x[1]["title"].casefold()))
-    for i, (score, r, bh, ah, sec) in enumerate(scored[: args.limit], 1):
+    for i, (score, r, bh, ah) in enumerate(scored[: args.limit], 1):
+        sec = best_section(r.get("text", ""), rx) if bh else None
         print("#%d [%s] %s  (%s chars)" % (i, NS_LABEL.get(r.get("ns"), str(r.get("ns"))), r["title"], r.get("chars", len(r.get("text", "")))))
         if ah:
             print("   aliases: " + ", ".join(ah[:6]))

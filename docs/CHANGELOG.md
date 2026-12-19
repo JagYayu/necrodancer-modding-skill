@@ -4,6 +4,12 @@
 
 This repository is the public GitHub distribution of the NecroDancer Modding Skill. The runtime package lives in [../skills/necrodancer-modding/](../skills/necrodancer-modding/); these notes describe releases of the whole skill and its evidence base.
 
+## 0.17.0 — 2026-12-19
+
+- NecroMCP documentation and interface references now describe v0.3.0: 41 `nd_*` tools (14 core + 27 API-family tools), including the breaking prefix rename and the new source-reviewed families. Only the core tools were live-tested.
+- Optimized the stdlib Python lookup helpers (lazy imports, precomputed document search text, faster dump-name enumeration, fewer allocations in wiki search); command-line output and indexes are unchanged.
+- Updated companion references, snapshot hashes and cross-links for the v0.3.0 surface.
+
 ## 0.16.0 — 2026-12-19
 
 - Added the **default determinism contract**: unless the user explicitly waives it, gameplay-affecting changes must preserve frame-synchronized multiplayer and replay behavior.

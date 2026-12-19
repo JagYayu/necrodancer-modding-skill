@@ -4,7 +4,7 @@
 
 **面向《节奏地牢》（Crypt of the NecroDancer）+ Synchrony 模组开发的离线、有据可查的 Agent Skill。**
 
-[![版本](https://img.shields.io/badge/version-0.16.0-2563eb.svg)](docs/CHANGELOG_ZhCn.md)
+[![版本](https://img.shields.io/badge/version-0.17.0-2563eb.svg)](docs/CHANGELOG_ZhCn.md)
 [![游戏快照](https://img.shields.io/badge/game%20snapshot-v4.2.1--b5713-2d79c7.svg)](#快照与证据)
 [![许可证](https://img.shields.io/badge/license-WTFPL-16a34a.svg)](LICENSE)
 [![Agent Skills](https://img.shields.io/badge/Agent%20Skills-SKILL.md-8b5cf6.svg)](skills/necrodancer-modding/SKILL.md)
@@ -66,7 +66,7 @@ DSH 也会扫描 `.agents/skills` 以及用户级 Skill 目录。其他 Agent Sk
 - **默认确定性契约**：只要用户没有明确豁免，任何影响玩法的改动都必须保持帧同步多人游戏与回放行为的确定性。新增的 **desync 检查清单**（来自 yuka 2023 年实战笔记，逐条给出源码引用）涵盖遍历顺序、RNG、仅本地状态与 in-turn 写入（[synchronization.md](skills/necrodancer-modding/references/topics/technical-concepts/synchronization.md)）。
 - **一份实际跑过的道具配方**（[references/new-item.md](skills/necrodancer-modding/references/new-item.md)）：从命名空间、贴图一直写到可加载的 Lua 道具和日志检查。第一版配方在真实游戏里做过挂载、注册和生成；数值效果与掉率没有逐项实测。
 - **三篇长篇架构研究**：Marukyu 的官方模组 Drift（像即时制、但底层是回合动作的汽车）、HyperRando（用 schema 随机化）、RC（引擎内 UI 与网络同步讲座）。这些是**静态读码，不是 API 契约**。
-- **NecroMCP 使用说明**：可选的本地单人桥接，包含暂停安全的九步循环、14 个工具名、失败处理和「超时不是重试信号」等限制。
+- **NecroMCP 使用说明**：可选的本地单人桥接，包含暂停安全的九步循环、8 个 API 家族的 41 个 `nd_*` 工具、护栏和「超时不是重试信号」等限制。
 - **便携路径发现**：仓库不附带任何机器专属路径。SKILL.md 的第一步就是运行：
 
 ~~~text
@@ -133,7 +133,7 @@ skills/necrodancer-modding/  真正的 SKILL —— 只复制/安装这个目录
 | [weapon-template-sprites.md](skills/necrodancer-modding/references/weapon-template-sprites.md) | 用拆分模板制作自定义武器形状贴图的流程 |
 | [scripting-contract.md](skills/necrodancer-modding/references/scripting-contract.md) | 加载时 vs 运行时、handler/filter 契约、ECS、命名空间与脚本加载 |
 | [live-reload.md](skills/necrodancer-modding/references/live-reload.md) | 运行中修改、调试控制台、日志与持久化 |
-| [necrodancer-mcp.md](skills/necrodancer-modding/references/necrodancer-mcp.md) | 可选的本地单人桥接：14 个工具、安全循环、失败与范围边界 |
+| [necrodancer-mcp.md](skills/necrodancer-modding/references/necrodancer-mcp.md) | 可选的本地单人桥接：8 个家族的 41 个 `nd_*` 工具、安全循环、护栏和范围边界 |
 | [preflight.md](skills/necrodancer-modding/references/preflight.md) | settings/组件静态检查、证据等级、「验证过」到底指什么 |
 | [troubleshooting.md](skills/necrodancer-modding/references/troubleshooting.md) | 报错分诊、踩坑清单、代码审查清单和验证流程 |
 
@@ -177,7 +177,7 @@ Wiki 是带日期的、经官方认证的第一手机制、剧情和术语来源
 
 仓库不包含引擎二进制。dump 是 Lua 脚本和游戏数据，不是原生运行时。`version`、组件效果、事件顺序都必须根据所引用的页面或源码核对。不确定的地方会明说。
 
-**可选的实机桥接。** [references/necrodancer-mcp.md](skills/necrodancer-modding/references/necrodancer-mcp.md) 记录了已验收的 **NecroMCP v0.2.0** 本地单人桥接接口（14 个工具：状态、视图、暂停安全步进、寻路、短距离移动、背包、炸弹、设置）。它是可选配套，只支持本地单人，需要手动从大厅开始并显式放开 Storage 白名单。只装这个 Skill 也完全能用。
+**可选的实机桥接。** [references/necrodancer-mcp.md](skills/necrodancer-modding/references/necrodancer-mcp.md) 记录了 **NecroMCP v0.3.0**：41 个 `nd_*` 工具（14 个已实机验证的核心运行控制工具，加上 27 个经源码审阅的 API 家族工具，覆盖音乐/拍点/时间缩放、自动存档/过场、聊天、会话读取、统计/回放、本地化、菜单、模组/DLC 和关卡/本局信息）。只有 v0.2.0 的核心经过真实本地单人运行；27 个新工具经过单测/模拟检查，尚未实机验证。它仍是可选的本地单人配套，需要手动从大厅开始并显式放开 Storage 白名单。只装这个 Skill 也完全能用。
 
 ## 参与贡献与反馈
 

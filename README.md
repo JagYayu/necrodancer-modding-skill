@@ -4,7 +4,7 @@
 
 **A source-grounded, offline Agent Skill for Crypt of the NecroDancer + Synchrony modding.**
 
-[![Version](https://img.shields.io/badge/version-0.16.0-2563eb.svg)](docs/CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-0.17.0-2563eb.svg)](docs/CHANGELOG.md)
 [![Game snapshot](https://img.shields.io/badge/game%20snapshot-v4.2.1--b5713-2d79c7.svg)](#snapshot-and-evidence)
 [![License](https://img.shields.io/badge/license-WTFPL-16a34a.svg)](LICENSE)
 [![Agent Skills](https://img.shields.io/badge/Agent%20Skills-SKILL.md-8b5cf6.svg)](skills/necrodancer-modding/SKILL.md)
@@ -66,7 +66,7 @@ DSH also scans `.agents/skills` and the user-level skill directories. Other Agen
 - **Determinism by default:** unless the user explicitly waives it, gameplay-affecting changes must preserve frame-synchronized multiplayer and replay behavior. A source-cited **desync checklist** from yuka's 2023 field notes covers iteration order, RNG, client-local state and in-turn mutation ([synchronization.md](skills/necrodancer-modding/references/topics/technical-concepts/synchronization.md)).
 - **A worked item recipe** ([references/new-item.md](skills/necrodancer-modding/references/new-item.md)) that starts from a namespace and sprite and ends with a loadable Lua item and log checks. The first version of this recipe was mounted, registered and spawned in a real game run; its numbers and drop rates were not measured.
 - **Three long-form architecture studies** of official developer Marukyu's mods: Drift (real-time-feeling turn action cars), HyperRando (schema randomisation), and RC (an in-engine UI and network-sync talk). These are **static source reviews, not API contracts**.
-- **NecroMCP usage notes** for the optional local single-player bridge: a pause-safe 9-step loop, the 14 tool names, failure handling and limits such as "a timeout is not a retry signal".
+- **NecroMCP usage notes** for the optional local single-player bridge: a pause-safe 9-step loop, 41 `nd_*` tools in 8 API families, guard behavior and limits such as "a timeout is not a retry signal".
 - **Portable path discovery**: no machine-specific paths are shipped. SKILL.md starts by running:
 
 ~~~text
@@ -133,7 +133,7 @@ These are the 15 top-level runtime references plus the index of the official-mod
 | [weapon-template-sprites.md](skills/necrodancer-modding/references/weapon-template-sprites.md) | Split-template workflow for custom weapon-shape sprite art |
 | [scripting-contract.md](skills/necrodancer-modding/references/scripting-contract.md) | Load-time vs run-time, handler/filter contracts, ECS, namespace and script loading |
 | [live-reload.md](skills/necrodancer-modding/references/live-reload.md) | Edit-while-running workflow, debug console, logs and persistence |
-| [necrodancer-mcp.md](skills/necrodancer-modding/references/necrodancer-mcp.md) | The optional local single-player bridge: 14 tools, safe loop, failure and scope limits |
+| [necrodancer-mcp.md](skills/necrodancer-modding/references/necrodancer-mcp.md) | The optional local single-player bridge: 41 `nd_*` tools in 8 families, safe loop, guards and scope limits |
 | [preflight.md](skills/necrodancer-modding/references/preflight.md) | Settings/component static checks, evidence levels, what "verified" means |
 | [troubleshooting.md](skills/necrodancer-modding/references/troubleshooting.md) | Exact-error triage, gotchas, code-review checklist and verification protocol |
 
@@ -177,7 +177,7 @@ Facts about the bundled snapshot (`data/snapshot.json` is the source of truth):
 
 No engine binary is bundled. The dump contains Lua scripts and game data, not the native runtime. `version`, component effects and event order still have to be checked against the cited pages or source. Uncertainties are deliberately left visible.
 
-**Optional live bridge.** [references/necrodancer-mcp.md](skills/necrodancer-modding/references/necrodancer-mcp.md) documents the accepted **NecroMCP v0.2.0** local single-player bridge interface (14 tools: state, view, pause-safe steps, path planning, short movement, inventory, bomb, settings). It is an optional companion, local single-player only, with a manual lobby start and explicit whitelist prerequisite. The skill itself works without it.
+**Optional live bridge.** [references/necrodancer-mcp.md](skills/necrodancer-modding/references/necrodancer-mcp.md) documents **NecroMCP v0.3.0**: 41 `nd_*` tools (the 14 proven core run-control tools plus 27 source-reviewed API-family tools for music/beat/time scale, autosave/cutscenes, chat, session readers, stats/replays, localization, menu, mods/DLC and level/run info). Only the v0.2.0 core saw actual local single-player runs; the 27 new tools are unit/synthetic checked, not live-tested. It remains an optional local single-player companion with a manual lobby start and explicit whitelist prerequisite. The skill itself works without it.
 
 ## Contributing and feedback
 

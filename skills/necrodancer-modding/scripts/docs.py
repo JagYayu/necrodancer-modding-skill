@@ -73,14 +73,14 @@ def plain(value: str) -> str:
     s = html.unescape(s)
     lines = []
     for line in s.splitlines():
-        line = re.sub(r"\s+", " ", line).strip()
+        line = " ".join(line.split())
         if line:
             lines.append(line)
     return "\n".join(lines)
 
 
 def one_line(s: str) -> str:
-    return re.sub(r"\s+", " ", s).strip()
+    return " ".join(s.split())
 
 
 def snippet(body: str, rx: re.Pattern, context: int) -> str:
@@ -123,7 +123,7 @@ def pick_section(text, sections, rx):
 
 def cmd_search(args) -> int:
     docs = load_docs()
-    pages = load_pages()
+    pages = None
     try:
         rx = re.compile(args.pattern, re.I)
     except re.error as e:
@@ -134,15 +134,15 @@ def cmd_search(args) -> int:
         title = d.get("title") or ""
         loc = d.get("location") or ""
         body = plain(d.get("text") or "")
-        if not (rx.search(title) or rx.search(loc) or rx.search(body)):
+        t_hit = rx.search(title)
+        l_hit = rx.search(loc)
+        body_count = sum(1 for _ in rx.finditer(body))
+        if not (t_hit or l_hit or body_count):
             continue
-        score = 0
-        if rx.search(title):
-            score += 50
-        if rx.search(loc):
-            score += 10
-        score += min(10, sum(1 for _ in rx.finditer(body))) * 3
+        score = (50 if t_hit else 0) + (10 if l_hit else 0) + min(10, body_count) * 3
         page_loc = loc.split("#", 1)[0]
+        if pages is None:
+            pages = load_pages()
         page = pages.get(page_loc)
         sec = None
         if page:
@@ -170,7 +170,6 @@ def cmd_search(args) -> int:
     return 0 if scored else 1
 
 def cmd_show(args) -> int:
-    docs = load_docs()
     loc_arg = _norm_location(args.location)
     page_loc = loc_arg.split("#", 1)[0]
     pages = load_pages()
@@ -223,6 +222,7 @@ def cmd_show(args) -> int:
             return 0
         if args.page or args.section:
             sys.exit(f"No converted page contains {page_loc!r}")
+    docs = load_docs()
     exact = [d for d in docs if (d.get("location") or "") == args.location]
     hits = exact or [d for d in docs if args.location in (d.get("location") or "")]
     if not hits:

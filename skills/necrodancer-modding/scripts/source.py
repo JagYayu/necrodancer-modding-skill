@@ -20,14 +20,10 @@ All commands use the Python standard library only.
 from __future__ import annotations
 
 import argparse
-import gzip
-import hashlib
 import json
 import os
 import re
 import sys
-import urllib.request
-import zipfile
 from pathlib import Path
 
 SKILL = Path(__file__).resolve().parent.parent
@@ -249,7 +245,7 @@ def load_paths():
         if os.environ.get(env_name):
             cfg[key] = os.environ[env_name]
             forced.add(key)
-    discovered = discover_paths()
+    discovered = None
     for key in PATH_KEYS:
         if key in forced:
             continue
@@ -258,7 +254,11 @@ def load_paths():
             exists = bool(cur) and Path(str(cur)).expanduser().exists()
         except OSError:
             exists = False
-        if not exists and discovered.get(key):
+        if exists:
+            continue
+        if discovered is None:
+            discovered = discover_paths()
+        if discovered.get(key):
             cfg[key] = discovered[key]
     return cfg
 
@@ -277,6 +277,8 @@ def find_archive():
 
 def do_fetch_dump(args):
     """Download the optional read-only dump zip from its GitHub release asset."""
+    import hashlib
+    import urllib.request
     snap_path = SKILL / "data" / "snapshot.json"
     snap = json.loads(snap_path.read_text(encoding="utf-8"))
     name = snap.get("dumpArchive")
@@ -326,7 +328,10 @@ class Dump:
     def __init__(self, directory=None, archive=None):
         self.directory = Path(directory) if directory else None
         self.archive = Path(archive) if archive else None
-        self._zip = zipfile.ZipFile(self.archive) if self.archive else None
+        self._zip = None
+        if self.archive:
+            import zipfile
+            self._zip = zipfile.ZipFile(self.archive)
         self._names = None
 
     @property
@@ -339,10 +344,13 @@ class Dump:
                 self._names = [n for n in self._zip.namelist() if not n.endswith("/")]
             else:
                 vals = []
-                for dirpath, dirnames, filenames in os.walk(self.directory):
+                root = str(self.directory)
+                for dirpath, dirnames, filenames in os.walk(root):
                     dirnames.sort()
+                    rel_dir = os.path.relpath(dirpath, root)
+                    prefix = "" if rel_dir == os.curdir else rel_dir.replace(os.sep, "/") + "/"
                     for fn in sorted(filenames):
-                        vals.append((Path(dirpath) / fn).relative_to(self.directory).as_posix())
+                        vals.append(prefix + fn)
                 self._names = vals
         return self._names
 
@@ -368,7 +376,7 @@ class Dump:
             low = rel.lower()
             if not any(low.startswith(r) for r in roots):
                 continue
-            if Path(rel).suffix.lower().lstrip(".") not in exts:
+            if os.path.splitext(rel)[1].lower().lstrip(".") not in exts:
                 continue
             if c and c not in low:
                 continue
@@ -389,8 +397,9 @@ class Dump:
         return None, cand
 
 
-def acquire_dump(args):
-    cfg = load_paths()
+def acquire_dump(args, cfg=None):
+    if cfg is None:
+        cfg = load_paths()
     explicit = getattr(args, "dump", None)
     value = explicit or cfg.get("dump")
     if value:
@@ -398,6 +407,7 @@ def acquire_dump(args):
         if p.is_dir():
             return Dump(directory=p)
         if p.is_file() and p.suffix.lower() == ".zip":
+            import zipfile
             try:
                 return Dump(archive=p)
             except zipfile.BadZipFile:
@@ -424,7 +434,7 @@ def cmd_where(args):
     archive = find_archive()
     print("bundledDump: " + (f"{archive} [ok]" if archive else "(none — optional: python scripts/source.py fetch-dump)"))
     try:
-        d = acquire_dump(args)
+        d = acquire_dump(args, cfg)
         print(f"sourceInUse: {d.kind} {getattr(d, 'directory', None) or getattr(d, 'archive', '')}")
         print(f"filesInSource: {len(d.names())}")
         if d.archive:
@@ -497,6 +507,7 @@ def do_show(args, dump):
 
 
 def do_sig(args):
+    import gzip
     p = SKILL / "data" / "source_signatures.jsonl.gz"
     if not p.is_file():
         sys.exit("Missing data/source_signatures.jsonl.gz; run scripts/build_signatures.py on a dump.")
@@ -533,6 +544,7 @@ def do_extract(args):
     if dest.exists() and any(dest.iterdir()):
         sys.exit(f"Destination is not empty: {dest}")
     dest.mkdir(parents=True, exist_ok=True)
+    import zipfile
     with zipfile.ZipFile(archive) as z:
         z.extractall(dest)
     print(f"Extracted {len(z.namelist())} entries -> {dest}")

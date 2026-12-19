@@ -205,16 +205,16 @@
     "indexBytes": 8085
   },
   "necrodancerMcp": {
-    "version": "v0.2.0",
-    "date": "2026-12-18",
+    "version": "v0.3.0",
+    "date": "2026-12-19",
     "page": "references/necrodancer-mcp.md",
-    "pageBytes": 13931,
-    "pageSha256": "c6b3bad9c0ca8e9f5db019f91ba608fd7527a6d296033848647aca4ae9bdeaa0",
-    "toolCount": 14,
-    "unitTests": 68,
+    "pageBytes": 17728,
+    "pageSha256": "4ad505590fbe3c7483e1c9e47272dc8ebfeba592864499d68cd18f0cac54fb5b",
+    "toolCount": 41,
+    "unitTests": 83,
     "topLevelReferences": 15,
-    "sourceSnapshot": "necrodancer-mcp v0.2.0 (accepted 2026-12-18), source repository commit d782c2ddab5ddcfc83b3af443a3dc610e687f569",
-    "evidence": "The page distills the accepted NecroMCP v0.2.0 contract, tests and reports; v0.15.0 adds documentation only and made no new game run. Boundary: local single-player only; no multiplayer/replay claim; no start-run tool or combat AI; three live-untested branches remain unit/source-only."
+    "sourceSnapshot": "necrodancer-mcp v0.3.0 source snapshot (2026-12-19); source repository working tree commit pending",
+    "evidence": "v0.3.0 page adds 27 API-family tools (25 read-only, 2 guarded controls); source-reviewed, 83 unit/contract tests and synthetic Lua fixtures only, no live game run. The core 14 v0.2.0 tools retain their earlier real local single-player evidence."
   },
   "dumpArchiveUrl": "https://github.com/JagYayu/necrodancer-modding-skill/releases/download/v0.15.0/necrodancer_dump_4.2.1-b5713.zip",
   "dumpArchiveStorage": "github-release-asset"
