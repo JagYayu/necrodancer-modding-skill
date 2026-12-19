@@ -4,6 +4,12 @@
 
 本仓库是 NecroDancer Modding Skill 的公开 GitHub 分发。实际运行的 Skill 在 [../skills/necrodancer-modding/](../skills/necrodancer-modding/)；这里记录整个 Skill 及其证据基础的版本变化。
 
+## 0.18.0 — 2026-12-19
+
+- NecroMCP 文档与接口参考更新到 v0.4.0：50 个 `nd_*` 工具（14 个核心 + 27 个 API 家族 + 9 个只读诊断），87 个单元测试。9 个诊断都在本地单人暂停实机中调用过，并经过两轮实测→修复；profiler 当时为空（性能日志关闭）、回放未激活。27 个 API 家族工具仍只有源码/单测/合成检查。
+- 新增诊断：`nd_get_debug_state`、`nd_get_performance`、`nd_get_profiler`、`nd_get_state_control`、`nd_get_window_state`、`nd_get_input_state`、`nd_get_sync_state`、`nd_get_replay_state`、`nd_read_log_tail`。
+- 新增 `docs/v04-tool-families.md`（及中文镜像），更新协议增补、agent playbook、快照页哈希/字节数与网关文档；SKILL.md 路由改为 50 个 `nd_*` 工具。
+
 ## 0.17.0 — 2026-12-19
 
 - NecroMCP 文档与接口参考更新到 v0.3.0：41 个 `nd_*` 工具（14 个核心 + 27 个 API 家族工具），包括破坏性的前缀重命名和新增的源码审阅家族。只有核心工具做过实机验证。

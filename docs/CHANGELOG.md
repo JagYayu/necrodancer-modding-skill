@@ -4,6 +4,12 @@
 
 This repository is the public GitHub distribution of the NecroDancer Modding Skill. The runtime package lives in [../skills/necrodancer-modding/](../skills/necrodancer-modding/); these notes describe releases of the whole skill and its evidence base.
 
+## 0.18.0 — 2026-12-19
+
+- NecroMCP documentation and references now describe v0.4.0: 50 `nd_*` tools (14 core + 27 API-family + 9 read-only diagnostics), 87 unit tests. The nine diagnostics were called in a live paused local single-player run and fixed after two test→fix rounds; profiler was empty (logging off) and replay inactive. The 27 API-family tools remain source/unit/synthetic only.
+- New diagnostics: `nd_get_debug_state`, `nd_get_performance`, `nd_get_profiler`, `nd_get_state_control`, `nd_get_window_state`, `nd_get_input_state`, `nd_get_sync_state`, `nd_get_replay_state`, and `nd_read_log_tail`.
+- Added `docs/v04-tool-families.md` (and Chinese mirror), updated the protocol addendum, agent playbook, snapshot page hash/bytes, and gateway docs; SKILL.md route now names 50 `nd_*` tools.
+
 ## 0.17.0 — 2026-12-19
 
 - NecroMCP documentation and interface references now describe v0.3.0: 41 `nd_*` tools (14 core + 27 API-family tools), including the breaking prefix rename and the new source-reviewed families. Only the core tools were live-tested.
