@@ -1,3 +1,8 @@
+## 1.0.0 — 2026-12-19
+
+- NecroMCP reference and snapshot now cover v1.0.0. No tool changes: still 79 `nd_*` tools, 104 tests, 66-line main.lua + 18 inert modules.
+- **Runtime permission correction:** the default 4.2.1 whitelist is insufficient for NecroMCP. Added the audited 15-module requirement, `scriptBlacklist` precedence, the tested machine’s wildcard configuration caveat, and the `std.getfenv` / `core.StandardLibrary` explanation to the NecroMCP reference, Lua topic, troubleshooting table and SKILL router. The public READMEs, agent playbooks and tool references were corrected the same day.
+
 # Changelog
 
 **English** · [简体中文](CHANGELOGS.zh-CN.md)

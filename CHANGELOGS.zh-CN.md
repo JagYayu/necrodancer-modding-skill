@@ -1,3 +1,8 @@
+## 1.0.0 — 2026-12-19
+
+- NecroMCP 参考与快照更新到 v1.0.0。工具无变化：仍为 79 个 `nd_*` 工具、104 个测试、66 行 main.lua + 18 个惰性模块。
+- **运行权限更正：** 4.2.1 默认白名单不足以保证 NecroMCP 可用。NecroMCP 参考、Lua 主题、故障排查表与 SKILL 路由加入了 15 个模块的白名单审计、`scriptBlacklist` 优先规则、实测机使用通配符配置的说明，以及 `std.getfenv`/`core.StandardLibrary` 的解释。同一天也修正了公开 README、agent playbook 和工具参考。
+
 # 变更日志
 
 [English](CHANGELOGS.md) · **简体中文**
