@@ -45,7 +45,7 @@ python skills/necrodancer-modding/scripts/source.py where
 如果新增顶层 reference，请同时更新：
 
 1. `skills/necrodancer-modding/SKILL.md` 的任务路由（只加一行，不要堆细节）；
-2. `README.md` 与 `README_ZhCn.md` 的文档地图；
+2. `README.md` 与 `README.zh-CN.md` 的文档地图；
 3. 若快照有变，更新 `data/snapshot.json` 的计数/哈希。
 
 ## 风格

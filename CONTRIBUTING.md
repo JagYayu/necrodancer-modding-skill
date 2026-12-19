@@ -1,6 +1,6 @@
 # Contributing
 
-**English** · [简体中文](CONTRIBUTING_ZhCn.md)
+**English** · [简体中文](CONTRIBUTING.zh-CN.md)
 
 Thanks for helping make agent-assisted NecroDancer modding more accurate. This is a documentation-and-data skill, so the most valuable contribution is usually a **precise correction with a source**, not more prose.
 
@@ -45,7 +45,7 @@ If you changed the topic map, also check that the 56 pages still exist and that 
 If your change adds a new top-level reference, update:
 
 1. the task router in `skills/necrodancer-modding/SKILL.md` (one line, not a paragraph of detail);
-2. the public documentation map in both `README.md` and `README_ZhCn.md`;
+2. the public documentation map in both `README.md` and `README.zh-CN.md`;
 3. counts/hashes in `data/snapshot.json` if the snapshot changed.
 
 ## Style

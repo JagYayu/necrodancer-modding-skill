@@ -205,16 +205,16 @@
     "indexBytes": 8085
   },
   "necrodancerMcp": {
-    "version": "v0.4.0",
+    "version": "v0.5.0",
     "date": "2026-12-19",
     "page": "references/necrodancer-mcp.md",
-    "pageBytes": 21202,
-    "pageSha256": "4844b37b12d24f7b866e3fba156c1b75e895121d6848e5c5bcf2302f7e69e793",
-    "toolCount": 50,
-    "unitTests": 87,
+    "pageBytes": 26262,
+    "pageSha256": "53dc42eebe9101a4ba91d6a0c3eabee16c45613154b6009841137c97e4f82084",
+    "toolCount": 51,
+    "unitTests": 91,
     "topLevelReferences": 15,
-    "sourceSnapshot": "necrodancer-mcp v0.4.0 source snapshot (2026-12-19); source repository working tree commit pending",
-    "evidence": "v0.4.0 adds 9 read-only getter diagnostics (total 50 tools, 87 unit tests). All nine bridge methods called live after two live-test → fix rounds in a paused restored local single-player run; profiler log empty (logging off), replay inactive, unusual availability source/unit only. v0.3.0 27 family tools source/unit/synthetic only. The core 14 v0.2.0 tools retain earlier real local single-player evidence."
+    "sourceSnapshot": "necrodancer-mcp v0.5.0 source snapshot (2026-12-19)",
+    "evidence": "v0.5.0 adds variable-radius/projected view options, 11 named nd_act tokens (nd_use_bomb removed), gated DebugCommand list/run (51 tools, 91 tests, 42-line main + 11 modules, 12 Lua files). Live on 2026-12-19: view radius 1/4/8 -> 9/81/289 tiles; include entities projected; beat-windowed nd_act right moved x0→1 (turn 1941), beat-windowed bomb spawned BombLit at (1,0) and consumed Bomb (turn 1957); after one fix nd_list_debug_commands returned 48 builtins (proxy __index), nd_run_debug_command print reached nd_get_chat, unknown name -> unknown_command. Other tokens accepted; their effects not individually proven. v0.4 diagnostics: nine getter-only tools live after two fix rounds; profiler empty/replay inactive. v0.3 family tools source/unit/synthetic only."
   },
   "dumpArchiveUrl": "https://github.com/JagYayu/necrodancer-modding-skill/releases/download/v0.15.0/necrodancer_dump_4.2.1-b5713.zip",
   "dumpArchiveStorage": "github-release-asset"

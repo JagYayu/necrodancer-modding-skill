@@ -1,8 +1,13 @@
 # 变更日志
 
-[English](CHANGELOG.md) · **简体中文**
+[English](CHANGELOGS.md) · **简体中文**
 
-本仓库是 NecroDancer Modding Skill 的公开 GitHub 分发。实际运行的 Skill 在 [../skills/necrodancer-modding/](../skills/necrodancer-modding/)；这里记录整个 Skill 及其证据基础的版本变化。
+本仓库是 NecroDancer Modding Skill 的公开 GitHub 分发。实际运行的 Skill 在 [skills/necrodancer-modding/](skills/necrodancer-modding/)；这里记录整个 Skill 及其证据基础的版本变化。
+
+## 0.19.0 — 2026-12-19
+
+- NecroMCP 参考与快照更新到 v0.5.0：51 个 `nd_*` 工具（13 核心 + 27 API 家族 + 9 只读诊断 + 2 个带门控的 DebugCommand 工具）、11 个具名 `nd_act` token（独立炸弹工具已移除）、可变范围且可裁剪的 `nd_get_view`、91 个测试。实机证据覆盖 view 选项、节拍窗口内的 right 移动与 bomb、一次修复后的 48 个内置命令列表、print 输出与未知命令错误；其他动作 token 只验证到 accepted。
+- 仓库语言文件统一为 `README.zh-CN.md`、`CONTRIBUTING.zh-CN.md`、根目录 `CHANGELOGS.md`/`CHANGELOGS.zh-CN.md`；README 去掉版本徽章并加入 banner/mark 资产。
 
 ## 0.18.0 — 2026-12-19
 
@@ -56,4 +61,4 @@
 - 加入官方认证的 Wiki 全站快照（2,283 页）、分类索引、分节查询和两篇社区指南消化。
 - 建立四层离线资料查询、路径 helper、道具配方，以及文件系统 Skill 布局。
 
-> 文档增加后数字会变化；权威的快照元数据在 [../skills/necrodancer-modding/data/snapshot.json](../skills/necrodancer-modding/data/snapshot.json)。
+> 文档增加后数字会变化；权威的快照元数据在 [skills/necrodancer-modding/data/snapshot.json](skills/necrodancer-modding/data/snapshot.json)。

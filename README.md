@@ -1,15 +1,16 @@
 <div align="center">
 
+<img src="docs/assets/necrodancer-modding-banner.svg" alt="NecroDancer Modding Skill — offline, source-grounded Agent Skill for Crypt of the NecroDancer + Synchrony" width="100%" />
+
 # NecroDancer Modding Skill
 
 **A source-grounded, offline Agent Skill for Crypt of the NecroDancer + Synchrony modding.**
 
-[![Version](https://img.shields.io/badge/version-0.18.0-2563eb.svg)](docs/CHANGELOG.md)
 [![Game snapshot](https://img.shields.io/badge/game%20snapshot-v4.2.1--b5713-2d79c7.svg)](#snapshot-and-evidence)
 [![License](https://img.shields.io/badge/license-WTFPL-16a34a.svg)](LICENSE)
 [![Agent Skills](https://img.shields.io/badge/Agent%20Skills-SKILL.md-8b5cf6.svg)](skills/necrodancer-modding/SKILL.md)
 
-**English** · [简体中文](README_ZhCn.md)
+**English** · [简体中文](README.zh-CN.md)
 
 </div>
 
@@ -102,8 +103,8 @@ The scripts live in [skills/necrodancer-modding/scripts/](skills/necrodancer-mod
 ## Repository layout
 
 ~~~text
-README.md, README_ZhCn.md   this page and its Chinese counterpart
-docs/CHANGELOG*.md           version history
+README.md, README.zh-CN.md   this page and its Chinese counterpart
+CHANGELOGS*.md           version history
 LICENSE                      WTFPL (see attribution notes below)
 skills/necrodancer-modding/   THE SKILL — copy/install this directory
   SKILL.md                    small agent-facing router (starts with path discovery)
@@ -177,7 +178,7 @@ Facts about the bundled snapshot (`data/snapshot.json` is the source of truth):
 
 No engine binary is bundled. The dump contains Lua scripts and game data, not the native runtime. `version`, component effects and event order still have to be checked against the cited pages or source. Uncertainties are deliberately left visible.
 
-**Optional live bridge.** [references/necrodancer-mcp.md](skills/necrodancer-modding/references/necrodancer-mcp.md) documents **NecroMCP v0.4.0**: 50 `nd_*` tools (14 core run-control tools, 27 API-family tools, and 9 read-only diagnostics for debug state, performance, profiler samples, transition permissions, window, input, sync, replay, and log tail). The original core and the nine diagnostics were called in a live local single-player run (the diagnostics after two test→fix rounds); the 27 API-family tools are source/unit checked only. Profiler and replay were observed only in their inactive states. It remains an optional local single-player companion with a manual lobby start and an explicit storage-whitelist prerequisite. The skill itself works without it.
+**Optional live bridge.** [references/necrodancer-mcp.md](skills/necrodancer-modding/references/necrodancer-mcp.md) documents **NecroMCP**: 51 `nd_*` tools (13 core run-control tools, 27 API-family tools, nine read-only diagnostics, and two gated DebugCommand tools), including variable-radius/projected views and 11 named action tokens. The original core and diagnostics were called in a live local single-player run (diagnostics after two test→fix rounds). The view, action and DebugCommand additions were live-tested on 2026-12-19, including one fix to the built-in command listing; the 27 API-family tools are source/unit checked only. Profiler and replay were observed only in their inactive states. It remains an optional local single-player companion with a manual lobby start and an explicit storage-whitelist prerequisite. The skill itself works without it.
 
 ## Contributing and feedback
 
@@ -190,4 +191,4 @@ No engine binary is bundled. The dump contains Lua scripts and game data, not th
 
 Original code and documentation in this repository are released under the **WTFPL** ([LICENSE](LICENSE)). The bundled snapshots summarise or quote third-party material and keep their upstream provenance: the Synchrony API documentation, the extracted game scripts/mod data, and the official-certified NecroDancer Wiki (CC BY-SA 4.0, see `data/snapshot.json` for the recorded source, date and hashes). Those upstream texts and game assets are not claimed to be original work. All product names belong to their respective owners.
 
-See [docs/CHANGELOG.md](docs/CHANGELOG.md) for the release history.
+See [CHANGELOGS.md](CHANGELOGS.md) for the release history.

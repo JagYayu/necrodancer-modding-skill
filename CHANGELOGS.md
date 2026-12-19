@@ -1,8 +1,13 @@
 # Changelog
 
-**English** · [简体中文](CHANGELOG_ZhCn.md)
+**English** · [简体中文](CHANGELOGS.zh-CN.md)
 
-This repository is the public GitHub distribution of the NecroDancer Modding Skill. The runtime package lives in [../skills/necrodancer-modding/](../skills/necrodancer-modding/); these notes describe releases of the whole skill and its evidence base.
+This repository is the public GitHub distribution of the NecroDancer Modding Skill. The runtime package lives in [skills/necrodancer-modding/](skills/necrodancer-modding/); these notes describe releases of the whole skill and its evidence base.
+
+## 0.19.0 — 2026-12-19
+
+- NecroMCP reference and snapshot now cover v0.5.0: 51 `nd_*` tools (13 core + 27 API-family + 9 read-only diagnostics + 2 gated DebugCommand tools), 11 named `nd_act` tokens (the separate bomb tool is removed), variable-radius/projected `nd_get_view`, and 91 tests. Live evidence covers view options, beat-windowed right movement and bomb, the 48-name builtin command listing after one fix, print output, and an unknown-command error; other action tokens were accepted only.
+- Repo language convention standardized: `README.zh-CN.md`, `CONTRIBUTING.zh-CN.md`, root `CHANGELOGS.md`/`CHANGELOGS.zh-CN.md`; version badges removed from the READMEs and new banner/mark assets added.
 
 ## 0.18.0 — 2026-12-19
 
@@ -56,4 +61,4 @@ This repository is the public GitHub distribution of the NecroDancer Modding Ski
 - Added the official-certified wiki snapshot (2,283 pages), category index, section-level lookups and two community-guide digests.
 - Built the four offline lookup layers, the path helpers, the item recipe and the filesystem skill layout.
 
-> Counts may change as documentation is added. The authoritative snapshot metadata is [../skills/necrodancer-modding/data/snapshot.json](../skills/necrodancer-modding/data/snapshot.json).
+> Counts may change as documentation is added. The authoritative snapshot metadata is [skills/necrodancer-modding/data/snapshot.json](skills/necrodancer-modding/data/snapshot.json).

@@ -1,10 +1,11 @@
 <div align="center">
 
+<img src="docs/assets/necrodancer-modding-banner.svg" alt="NecroDancer Modding Skill — offline, source-grounded Agent Skill for Crypt of the NecroDancer + Synchrony" width="100%" />
+
 # NecroDancer Modding Skill
 
 **面向《节奏地牢》（Crypt of the NecroDancer）+ Synchrony 模组开发的离线、有据可查的 Agent Skill。**
 
-[![版本](https://img.shields.io/badge/version-0.18.0-2563eb.svg)](docs/CHANGELOG_ZhCn.md)
 [![游戏快照](https://img.shields.io/badge/game%20snapshot-v4.2.1--b5713-2d79c7.svg)](#快照与证据)
 [![许可证](https://img.shields.io/badge/license-WTFPL-16a34a.svg)](LICENSE)
 [![Agent Skills](https://img.shields.io/badge/Agent%20Skills-SKILL.md-8b5cf6.svg)](skills/necrodancer-modding/SKILL.md)
@@ -102,8 +103,8 @@ docs.py show "MyPage" --section "…" # 只读相关的一节
 ## 仓库结构
 
 ~~~text
-README.md, README_ZhCn.md   本页及其英文版
-docs/CHANGELOG*.md           版本历史
+README.md, README.zh-CN.md   本页及其英文版
+CHANGELOGS*.md           版本历史
 LICENSE                      WTFPL（详见下面的来源说明）
 skills/necrodancer-modding/  真正的 SKILL —— 只复制/安装这个目录
   SKILL.md                    给 agent 看的小型路由器（第一步是路径发现）
@@ -177,12 +178,12 @@ Wiki 是带日期的、经官方认证的第一手机制、剧情和术语来源
 
 仓库不包含引擎二进制。dump 是 Lua 脚本和游戏数据，不是原生运行时。`version`、组件效果、事件顺序都必须根据所引用的页面或源码核对。不确定的地方会明说。
 
-**可选的实机桥接。** [references/necrodancer-mcp.md](skills/necrodancer-modding/references/necrodancer-mcp.md) 记录了 **NecroMCP v0.4.0**：50 个 `nd_*` 工具（14 个核心运行控制、27 个 API 家族工具，以及 9 个只读诊断：调试状态、性能、profiler 样本、转换权限、窗口、输入、同步、回放和日志尾部）。原有核心与这 9 个诊断都在本地单人实机中调用过（诊断经过两轮实测→修复）；27 个 API 家族工具只有源码/单测检查，未实机验证。Profiler 和回放只观察到未激活状态。它仍是可选的本地单人配套，需要手动从大厅开始并显式放开 Storage 白名单。只装这个 Skill 也完全能用。
+**可选的实机桥接。** [references/necrodancer-mcp.md](skills/necrodancer-modding/references/necrodancer-mcp.md) 记录了 **NecroMCP**：51 个 `nd_*` 工具（13 个核心运行控制、27 个 API 家族工具、9 个只读诊断和 2 个带门控的 DebugCommand 工具），包含动态 radius 视图、include 裁剪与 11 个具名动作 token。原有核心与诊断都在本地单人实机中调用过（诊断经过两轮实测→修复）；视图、动作和 DebugCommand 新能力也在 2026-12-19 实机测试，期间修复过一次内置命令列表；27 个 API 家族工具只有源码/单测检查。Profiler 和回放只观察到未激活状态。它仍是可选的本地单人配套，需要手动从大厅开始并显式放开 Storage 白名单。只装这个 Skill 也完全能用。
 
 ## 参与贡献与反馈
 
 - 发现 API 名字写错、缺字段、引用失效或配方有问题？请开 issue，给出**确切的文件和行号**、页面/小节、游戏版本，最好再附上证明它的文档或 Lua 源码。
-- 欢迎修正、新参考、独立 skill 与 PR，先看 [CONTRIBUTING_ZhCn.md](CONTRIBUTING_ZhCn.md)。证据标签要保持诚实：有日志/截图才写 `game-observed`；有引用的写 `source-reviewed`；未经验证的主张写 `user-reported-unverified`。
+- 欢迎修正、新参考、独立 skill 与 PR，先看 [CONTRIBUTING.zh-CN.md](CONTRIBUTING.zh-CN.md)。证据标签要保持诚实：有日志/截图才写 `game-observed`；有引用的写 `source-reviewed`；未经验证的主张写 `user-reported-unverified`。
 - 不要把引擎猜测或模型记忆当成事实。不要把大段文档贴进上下文文件——给出正确数据层的指针即可。
 - 新增系统知识时，优先补已有的主题页，而不是另开顶层文件。若确实新增顶层 reference，请同步更新 SKILL.md 的路由和快照元数据。
 
@@ -190,4 +191,4 @@ Wiki 是带日期的、经官方认证的第一手机制、剧情和术语来源
 
 本仓库原创的代码与文档采用 **WTFPL**（[LICENSE](LICENSE)）。内嵌快照是对第三方材料的整理或引用，并保留上游出处：Synchrony API 文档、解包的游戏脚本/模组数据，以及官方认证的 NecroDancer Wiki（CC BY-SA 4.0，来源、日期与哈希见 `data/snapshot.json`）。这些上游文本与游戏资源不声称为原创内容；相关产品名归各自所有者。
 
-版本历史见 [docs/CHANGELOG_ZhCn.md](docs/CHANGELOG_ZhCn.md)。
+版本历史见 [CHANGELOGS.zh-CN.md](CHANGELOGS.zh-CN.md)。
