@@ -205,16 +205,16 @@
     "indexBytes": 8085
   },
   "necrodancerMcp": {
-    "version": "v0.6.0",
+    "version": "v0.7.0",
     "date": "2026-12-19",
     "page": "references/necrodancer-mcp.md",
-    "pageBytes": 31504,
-    "pageSha256": "799514d6d0e6b35a51641c7a0aaf6c80034585bd5b747d22e993419749705a2e",
-    "toolCount": 72,
-    "unitTests": 99,
+    "pageBytes": 34289,
+    "pageSha256": "b4d20f1d1b9ef007966cdf44e5635a513cbdaf2b7cc866295e3f0f4f7bf0cf58",
+    "toolCount": 79,
+    "unitTests": 104,
     "topLevelReferences": 15,
-    "sourceSnapshot": "necrodancer-mcp v0.6.0 source snapshot (2026-12-19)",
-    "evidence": "v0.6.0 adds 21 schema/world/menu/soundtrack/enums/Lua/DebugCommand-context tools (72 nd_* tools, 99 tests, 59-line main + 15 modules, 16 Lua files). Live on 2026-12-19: entity/component/tile/enum lists and schemas, 87 entities, 82 tick handlers, attack flags, descent types, errors; get_entity default now ~0.25s with component names only (fields via component or include_fields); soundtrack set/restore; nd_run_lua std/std.debug/require and typed multiple results/budget error; action_id=11 beat-windowed BombLit spawned and consumed the Bomb (turn 2114→2129); menu_action selected Customize, activated entries and backed out. Live fixes: get_entity default field walk, enum discovery via loadedScripts (235 enums), run_lua std environment. v0.5.0 prior live boundary retained: view radius 1/4/8 -> 9/81/289 tiles, include projection, right moved, bomb spawned/consumed, 48 built-in DebugCommands, print/unknown; other tokens accepted only. v0.4 diagnostics live after two fix rounds; profiler empty/replay inactive. v0.3.family tools source/unit/synthetic only."
+    "sourceSnapshot": "necrodancer-mcp v0.7.0 source snapshot (2026-12-19)",
+    "evidence": "v0.7.0 adds 7 scenario/reload/event-trace tools (79 nd_* tools, 104 tests, 66-line main + 18 modules, 19 Lua files): enum accepted_names/preview_values, event-handler mod filter, scenario spawn/goto/select/time-scale, reload mod, load report and event trace. Live 2026-12-19 paused local single-player: Action.Special accepted names+18 preview values; tick mod filter 1 of 82; timeScale 1→2→1; spawn Bat 87→88 entities; goto level 2→1; select_character only lobby next-run choice; trace start/read/since_seq/limit/clear/stop (20 ring, dropped grew, 1 wrapper restored); reload_mod self reload succeeded after getfenv and trace action-strip live fixes; load_error_count 0. Omitted-events all trace, active profiler/replay and rare branches remain source/unit-only. Earlier v0.6/v0.5 evidence retained in reference and changelog."
   },
   "dumpArchiveUrl": "https://github.com/JagYayu/necrodancer-modding-skill/releases/download/v0.15.0/necrodancer_dump_4.2.1-b5713.zip",
   "dumpArchiveStorage": "github-release-asset"

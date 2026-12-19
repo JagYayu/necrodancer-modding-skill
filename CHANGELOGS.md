@@ -4,6 +4,16 @@
 
 This repository is the public GitHub distribution of the NecroDancer Modding Skill. The runtime package lives in [skills/necrodancer-modding/](skills/necrodancer-modding/); these notes describe releases of the whole skill and its evidence base.
 
+## 0.21.0 — 2026-12-19
+
+- NecroMCP reference and snapshot now cover v0.7.0: 79 `nd_*` tools (13 core + 27 API-family + 9 read-only diagnostics + 2 gated DebugCommand + 21 schema/world/menu/soundtrack/Lua + 7 scenario/reload/event-trace), 104 tests, 66-line main.lua + 18 inert modules (19 Lua files).
+- Added detail for enum accepted_names/preview_values, event-handler mod filtering, scenario spawn/goto_level/select_character/time_scale (lobby next-run selection only), nd_reload_mod and live load report, and bounded nd_trace_events. Live evidence includes one getfenv-based reload success and trace start/read/since_seq/limit/clear/stop; boundaries remain omitted-events all trace, active profiler/replay and rare errors.
+- v0.6.0 were the 21 schema/world/menu/soundtrack/Lua tools, 99 tests and 72 total at that time.
+
+## 0.20.0 — 2026-12-19
+
+- NecroMCP reference and snapshot updated for v0.6.0: 21 new schema/world/menu/soundtrack/Lua tools (72 total), 99 tests, 59-line main + 15 inert modules. The reference documents live fixes to run_lua's std environment, enum discovery via loadedScripts, and the faster default get_entity result (component names only; component/include_fields for fields).
+
 ## 0.19.0 — 2026-12-19
 
 - NecroMCP reference and snapshot now cover v0.5.0: 51 `nd_*` tools (13 core + 27 API-family + 9 read-only diagnostics + 2 gated DebugCommand tools), 11 named `nd_act` tokens (the separate bomb tool is removed), variable-radius/projected `nd_get_view`, and 91 tests. Live evidence covers view options, beat-windowed right movement and bomb, the 48-name builtin command listing after one fix, print output, and an unknown-command error; other action tokens were accepted only.

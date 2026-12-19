@@ -4,6 +4,16 @@
 
 本仓库是 NecroDancer Modding Skill 的公开 GitHub 分发。实际运行的 Skill 在 [skills/necrodancer-modding/](skills/necrodancer-modding/)；这里记录整个 Skill 及其证据基础的版本变化。
 
+## 0.21.0 — 2026-12-19
+
+- NecroMCP 参考与快照更新到 v0.7.0：79 个 `nd_*` 工具（13 核心 + 27 API 家族 + 9 只读诊断 + 2 带门控 DebugCommand + 21 schema/世界/菜单/原声带/Lua + 7 场景/重载/事件追踪），104 个测试，66 行 main.lua + 18 个惰性模块（19 个 Lua 文件）。
+- 增补枚举 accepted_names/preview_values、事件处理器 mod 过滤、场景 spawn/goto_level/select_character/time_scale（后者只改大厅下一局选择）、nd_reload_mod 与加载报告、有界 nd_trace_events。实机证据包括 getfenv 修复后的一次自热重载成功，以及 trace 的 start/read/since_seq/limit/clear/stop；边界仍是省略 events 的全事件追踪、激活的 profiler/replay 和罕见错误。
+- 当时的 v0.6.0 新增了 21 个 schema/世界/菜单/原声带/Lua 工具、99 个测试，共 72 个工具。
+
+## 0.20.0 — 2026-12-19
+
+- NecroMCP 参考与快照更新到 v0.6.0：新增 21 个 schema/世界/菜单/原声带/Lua 工具（共 72 个）、99 个测试、59 行 main + 15 个惰性模块。参考记录了 run_lua 标准库环境、loadedScripts 枚举发现、以及默认 get_entity 改快（只列组件名；component/include_fields 才读字段）等实机修复。
+
 ## 0.19.0 — 2026-12-19
 
 - NecroMCP 参考与快照更新到 v0.5.0：51 个 `nd_*` 工具（13 核心 + 27 API 家族 + 9 只读诊断 + 2 个带门控的 DebugCommand 工具）、11 个具名 `nd_act` token（独立炸弹工具已移除）、可变范围且可裁剪的 `nd_get_view`、91 个测试。实机证据覆盖 view 选项、节拍窗口内的 right 移动与 bomb、一次修复后的 48 个内置命令列表、print 输出与未知命令错误；其他动作 token 只验证到 accepted。
