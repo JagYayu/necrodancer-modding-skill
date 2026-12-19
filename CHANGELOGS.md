@@ -1,3 +1,9 @@
+## 1.0.1 — 2026-12-19
+
+- Added an uninstall path for the Skill: `scripts/uninstall_skill.py` (preview by default, `--yes`, `--root`, `--json`) validates the `necrodancer-modding` frontmatter name, refuses when the current directory is inside the target, and removes the whole skill directory. READMEs point CLI-managed installs to `npx skills remove necrodancer-modding -y` (with `-g` for user installs).
+- Updated the READMEs' stale NecroMCP counts from 50/51 to the current 79 tools across six families, documented v1.0.1's 109 tests, uninstall helpers and 15-module whitelist boundary, and added a concise Uninstall section to the NecroMCP reference.
+- Snapshot is now NecroMCP v1.0.1; reference page refreshed (size and SHA-256 updated); no tool definition changed.
+
 ## 1.0.0 — 2026-12-19
 
 - NecroMCP reference and snapshot now cover v1.0.0. No tool changes: still 79 `nd_*` tools, 104 tests, 66-line main.lua + 18 inert modules.

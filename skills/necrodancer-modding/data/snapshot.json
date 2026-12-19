@@ -205,16 +205,16 @@
     "indexBytes": 8085
   },
   "necrodancerMcp": {
-    "version": "v1.0.0",
+    "version": "v1.0.1",
     "date": "2026-12-19",
     "page": "references/necrodancer-mcp.md",
-    "pageBytes": 35429,
-    "pageSha256": "660089e32abe4b7dcd22e2832aa041c295cb5328ba278ea7110aea06c647d73f",
+    "pageBytes": 36619,
+    "pageSha256": "345628451c1dcb39d4fd47c7ecd7ccb797364fb4cded699fde4f3737a6cde708",
     "toolCount": 79,
-    "unitTests": 104,
+    "unitTests": 109,
     "topLevelReferences": 15,
-    "sourceSnapshot": "necrodancer-mcp v1.0.0 source snapshot (2026-12-19)",
-    "evidence": "v0.7.0 adds 7 scenario/reload/event-trace tools (79 nd_* tools, 104 tests, 66-line main + 18 modules, 19 Lua files): enum accepted_names/preview_values, event-handler mod filter, scenario spawn/goto/select/time-scale, reload mod, load report and event trace. Live 2026-12-19 paused local single-player: Action.Special accepted names+18 preview values; tick mod filter 1 of 82; timeScale 1→2→1; spawn Bat 87→88 entities; goto level 2→1; select_character only lobby next-run choice; trace start/read/since_seq/limit/clear/stop (20 ring, dropped grew, 1 wrapper restored); reload_mod self reload succeeded after getfenv and trace action-strip live fixes; load_error_count 0. Omitted-events all trace, active profiler/replay and rare branches remain source/unit-only. Earlier v0.6/v0.5 evidence retained in reference and changelog. v1.0.0 adds no tools: it records the runtime-whitelist audit (15 modules outside the default 4.2.1 whitelist; scriptBlacklist necro.mod.* wins; all live evidence used scriptWhitelist [\"*\"] / scriptBlacklist []; std.getfenv is from core.StandardLibrary, not a mod global) and corrects the README/playbook/reference documentation."
+    "sourceSnapshot": "necrodancer-mcp v1.0.1 source snapshot (2026-12-19)",
+    "evidence": "v0.7.0 adds 7 scenario/reload/event-trace tools (79 nd_* tools, 104 tests, 66-line main + 18 modules, 19 Lua files): enum accepted_names/preview_values, event-handler mod filter, scenario spawn/goto/select/time-scale, reload mod, load report and event trace. Live 2026-12-19 paused local single-player: Action.Special accepted names+18 preview values; tick mod filter 1 of 82; timeScale 1→2→1; spawn Bat 87→88 entities; goto level 2→1; select_character only lobby next-run choice; trace start/read/since_seq/limit/clear/stop (20 ring, dropped grew, 1 wrapper restored); reload_mod self reload succeeded after getfenv and trace action-strip live fixes; load_error_count 0. Omitted-events all trace, active profiler/replay and rare branches remain source/unit-only. Earlier v0.6/v0.5 evidence retained in reference and changelog. v1.0.1 adds no tools: it adds the Skill uninstall helper (scripts/uninstall_skill.py) and the NecroMCP stdlib uninstaller (necrodancer-mcp-uninstall / python -m necrodancer_mcp.uninstall; preview default, --yes deletes only validated mod and mailbox directories; 109 tests total). v1.0.0 recorded the runtime-whitelist audit (15 modules outside the default 4.2.1 whitelist; scriptBlacklist necro.mod.* wins; all live evidence used scriptWhitelist [\"*\"] / scriptBlacklist []; std.getfenv is from core.StandardLibrary, not a mod global) and corrects the README/playbook/reference documentation."
   },
   "dumpArchiveUrl": "https://github.com/JagYayu/necrodancer-modding-skill/releases/download/v0.15.0/necrodancer_dump_4.2.1-b5713.zip",
   "dumpArchiveStorage": "github-release-asset"

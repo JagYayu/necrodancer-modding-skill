@@ -53,6 +53,24 @@ The CLI copies or links the skill directory; keep its folder tree intact because
 
 DSH also scans `.agents/skills` and the user-level skill directories. Other Agent Skills hosts use their documented skills directory.
 
+### Uninstall
+
+For an installation managed by the skills CLI, remove it with the same CLI so agent links and lock entries are cleaned with it:
+
+~~~bash
+npx skills remove necrodancer-modding -y
+# add -g if you installed at user scope
+~~~
+
+For a manual copy, use the bundled helper (preview first; add `--yes` to delete):
+
+~~~bash
+python skills/necrodancer-modding/scripts/uninstall_skill.py
+python skills/necrodancer-modding/scripts/uninstall_skill.py --yes
+~~~
+
+It verifies the SKILL.md frontmatter name `necrodancer-modding`, refuses to run if the current directory is inside the target, and deletes the whole skill directory (including an optional local_paths.json cache or fetched dump). Use `--root` to point at another copy. For symlink or junction installs made by the CLI, use `npx skills remove` instead. It does not touch game files, saves or other skills.
+
 **Requirements.** Python 3.10+ with only the standard library is enough for all bundled helpers (tested with Python 3.12). The game itself is not required for document lookup: the optional dump zip is a GitHub Release asset and can be fetched once with `source.py fetch-dump`. A local game install enables source-version checks, log reading, install helpers and live testing.
 
 ## What the agent gets
@@ -67,7 +85,7 @@ DSH also scans `.agents/skills` and the user-level skill directories. Other Agen
 - **Determinism by default:** unless the user explicitly waives it, gameplay-affecting changes must preserve frame-synchronized multiplayer and replay behavior. A source-cited **desync checklist** from yuka's 2023 field notes covers iteration order, RNG, client-local state and in-turn mutation ([synchronization.md](skills/necrodancer-modding/references/topics/technical-concepts/synchronization.md)).
 - **A worked item recipe** ([references/new-item.md](skills/necrodancer-modding/references/new-item.md)) that starts from a namespace and sprite and ends with a loadable Lua item and log checks. The first version of this recipe was mounted, registered and spawned in a real game run; its numbers and drop rates were not measured.
 - **Three long-form architecture studies** of official developer Marukyu's mods: Drift (real-time-feeling turn action cars), HyperRando (schema randomisation), and RC (an in-engine UI and network-sync talk). These are **static source reviews, not API contracts**.
-- **NecroMCP usage notes** for the optional local single-player bridge: a pause-safe 9-step loop, 50 `nd_*` tools (incl. 9 read-only diagnostics), guard behavior and limits such as "a timeout is not a retry signal".
+- **NecroMCP usage notes** for the optional local single-player bridge: a pause-safe 9-step loop, 79 `nd_*` tools across six families (13 core, 27 API-family, 9 read-only diagnostics, 2 gated DebugCommand, 21 schema/world/menu/soundtrack/Lua, 7 scenario/reload/trace), guard behavior and limits such as "a timeout is not a retry signal".
 - **Portable path discovery**: no machine-specific paths are shipped. SKILL.md starts by running:
 
 ~~~text
@@ -134,7 +152,7 @@ These are the 15 top-level runtime references plus the index of the official-mod
 | [weapon-template-sprites.md](skills/necrodancer-modding/references/weapon-template-sprites.md) | Split-template workflow for custom weapon-shape sprite art |
 | [scripting-contract.md](skills/necrodancer-modding/references/scripting-contract.md) | Load-time vs run-time, handler/filter contracts, ECS, namespace and script loading |
 | [live-reload.md](skills/necrodancer-modding/references/live-reload.md) | Edit-while-running workflow, debug console, logs and persistence |
-| [necrodancer-mcp.md](skills/necrodancer-modding/references/necrodancer-mcp.md) | The optional local single-player bridge: 50 `nd_*` tools incl. 9 read-only diagnostics, safe loop, guards and scope limits |
+| [necrodancer-mcp.md](skills/necrodancer-modding/references/necrodancer-mcp.md) | The optional local single-player bridge: 79 `nd_*` tools across six families, safe loop, guards, uninstall and scope limits |
 | [preflight.md](skills/necrodancer-modding/references/preflight.md) | Settings/component static checks, evidence levels, what "verified" means |
 | [troubleshooting.md](skills/necrodancer-modding/references/troubleshooting.md) | Exact-error triage, gotchas, code-review checklist and verification protocol |
 
@@ -151,6 +169,7 @@ The other docs are the 56 files under [references/topics/](skills/necrodancer-mo
 | `tail_log.py` | Follow/read the right NecroDancer.log lines for a task |
 | `preflight_mod.py` | Static settings/component sanity checks before launching the game |
 | `enable_diagnostic.py` | Check whether the mod is enabled in the available stores and whether the log shows a mount |
+| `uninstall_skill.py` | Preview and remove this manually installed Skill directory (`npx skills remove necrodancer-modding -y` for CLI installs) |
 | `topic_audit.py` | Validate the 56-topic structure and metadata |
 | `sectiontext.py` | Section parser shared by `docs.py` and `wiki.py` |
 | `build_signatures.py`, `pack_dump.py`, `fetch_docs.py`, `fetch_wiki.py` | Build-time ingestion helpers for the offline snapshots |
@@ -178,7 +197,7 @@ Facts about the bundled snapshot (`data/snapshot.json` is the source of truth):
 
 No engine binary is bundled. The dump contains Lua scripts and game data, not the native runtime. `version`, component effects and event order still have to be checked against the cited pages or source. Uncertainties are deliberately left visible.
 
-**Optional live bridge.** [references/necrodancer-mcp.md](skills/necrodancer-modding/references/necrodancer-mcp.md) documents **NecroMCP**: 51 `nd_*` tools (13 core run-control tools, 27 API-family tools, nine read-only diagnostics, and two gated DebugCommand tools), including variable-radius/projected views and 11 named action tokens. The original core and diagnostics were called in a live local single-player run (diagnostics after two test→fix rounds). The view, action and DebugCommand additions were live-tested on 2026-12-19, including one fix to the built-in command listing; the 27 API-family tools are source/unit checked only. Profiler and replay were observed only in their inactive states. It remains an optional local single-player companion with a manual lobby start and an explicit storage-whitelist prerequisite. The skill itself works without it.
+**Optional live bridge.** [references/necrodancer-mcp.md](skills/necrodancer-modding/references/necrodancer-mcp.md) documents **NecroMCP v1.0.1**: 79 `nd_*` tools (13 core run-control, 27 API-family, 9 read-only diagnostics, 2 gated DebugCommand, 21 schema/world/menu/soundtrack/Lua, and 7 scenario/reload/event-trace tools), variable-radius/projected views, 11 named action tokens plus `action_id`, `nd_menu_action` and ⚠ `nd_run_lua`, and the uninstall helpers for its mod/mailbox and this Skill. All 79 tools have source/contract coverage; the v0.4–v0.7 additions were live-tested in a paused local single-player run, with fixes after the test rounds; the 27 API-family tools remain source/unit/synthetic only and active-profiler/replay branches remain unobserved. It is an optional local single-player companion with a manual lobby start and a 15-module runtime-whitelist prerequisite; the Skill itself works without it.
 
 ## Contributing and feedback
 

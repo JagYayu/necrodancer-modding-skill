@@ -1,3 +1,9 @@
+## 1.0.1 — 2026-12-19
+
+- 为 Skill 增加了卸载路径：`scripts/uninstall_skill.py`（默认预览，`--yes`、`--root`、`--json`）会验证 frontmatter 的 `necrodancer-modding` 名称，拒绝在当前目录位于目标 Skill 内时运行，并删除整个 Skill 目录。README 指引 CLI 安装用 `npx skills remove necrodancer-modding -y`（用户级加 `-g`）。
+- 修正了 README 里过时的 NecroMCP 工具数（50/51 → 六个家族共 79 个），写明 v1.0.1 的 109 个测试、卸载 helper 与 15 模块白名单边界，并在 NecroMCP 参考中增加简明的卸载章节。
+- 快照更新为 NecroMCP v1.0.1；参考页大小与 SHA-256 已刷新；工具定义未变。
+
 ## 1.0.0 — 2026-12-19
 
 - NecroMCP 参考与快照更新到 v1.0.0。工具无变化：仍为 79 个 `nd_*` 工具、104 个测试、66 行 main.lua + 18 个惰性模块。

@@ -53,6 +53,24 @@ CLI 会复制或链接整个 Skill 目录。请保持目录结构完整：所有
 
 DSH 也会扫描 `.agents/skills` 以及用户级 Skill 目录。其他 Agent Skills 宿主请使用它文档中规定的目录。
 
+### 卸载
+
+用 skills CLI 安装的，优先用同一 CLI 一并清理 agent 链接和锁文件：
+
+~~~bash
+npx skills remove necrodancer-modding -y
+# 用户级安装加 -g
+~~~
+
+手动复制安装可用自带 helper（先预览，加 --yes 才删除）：
+
+~~~bash
+python skills/necrodancer-modding/scripts/uninstall_skill.py
+python skills/necrodancer-modding/scripts/uninstall_skill.py --yes
+~~~
+
+它先验证 SKILL.md frontmatter 的 name: necrodancer-modding，并拒绝在 Skill 目录内运行时删除自己，然后删除整个 Skill 目录（连同可能存在的 local_paths.json 缓存和已下载 dump）。可用 `--root` 指定另一份副本。CLI 安装的符号链接/目录联接请交给 npx skills remove 处理，不要用这个 helper。它不会动游戏文件、存档或其他 Skill。
+
 **环境要求。** 所有自带脚本只依赖 Python 3.10+ 标准库（实际用 Python 3.12 测试）。一页文档的查询不需要安装游戏：可选的 dump 压缩包是 GitHub Release 附件，运行一次 `source.py fetch-dump` 即可下载。如果本机有游戏，则会额外启用源版本检查、日志读取、安装辅助和实机验证。
 
 ## 这个 Skill 给 Agent 什么
@@ -67,7 +85,7 @@ DSH 也会扫描 `.agents/skills` 以及用户级 Skill 目录。其他 Agent Sk
 - **默认确定性契约**：只要用户没有明确豁免，任何影响玩法的改动都必须保持帧同步多人游戏与回放行为的确定性。新增的 **desync 检查清单**（来自 yuka 2023 年实战笔记，逐条给出源码引用）涵盖遍历顺序、RNG、仅本地状态与 in-turn 写入（[synchronization.md](skills/necrodancer-modding/references/topics/technical-concepts/synchronization.md)）。
 - **一份实际跑过的道具配方**（[references/new-item.md](skills/necrodancer-modding/references/new-item.md)）：从命名空间、贴图一直写到可加载的 Lua 道具和日志检查。第一版配方在真实游戏里做过挂载、注册和生成；数值效果与掉率没有逐项实测。
 - **三篇长篇架构研究**：Marukyu 的官方模组 Drift（像即时制、但底层是回合动作的汽车）、HyperRando（用 schema 随机化）、RC（引擎内 UI 与网络同步讲座）。这些是**静态读码，不是 API 契约**。
-- **NecroMCP 使用说明**：可选的本地单人桥接，包含暂停安全的九步循环、50 个 `nd_*` 工具（含 9 个只读诊断）、护栏和「超时不是重试信号」等限制。
+- **NecroMCP 使用说明**：可选的本地单人桥接，包含暂停安全的九步循环、六个家族共 79 个 `nd_*` 工具（13 核心、27 API 家族、9 只读诊断、2 带门控 DebugCommand、21 schema/世界/菜单/原声带/Lua、7 场景/重载/追踪）、护栏和「超时不是重试信号」等限制。
 - **便携路径发现**：仓库不附带任何机器专属路径。SKILL.md 的第一步就是运行：
 
 ~~~text
@@ -134,7 +152,7 @@ skills/necrodancer-modding/  真正的 SKILL —— 只复制/安装这个目录
 | [weapon-template-sprites.md](skills/necrodancer-modding/references/weapon-template-sprites.md) | 用拆分模板制作自定义武器形状贴图的流程 |
 | [scripting-contract.md](skills/necrodancer-modding/references/scripting-contract.md) | 加载时 vs 运行时、handler/filter 契约、ECS、命名空间与脚本加载 |
 | [live-reload.md](skills/necrodancer-modding/references/live-reload.md) | 运行中修改、调试控制台、日志与持久化 |
-| [necrodancer-mcp.md](skills/necrodancer-modding/references/necrodancer-mcp.md) | 可选的本地单人桥接：50 个 `nd_*` 工具（含 9 个只读诊断）、安全循环、护栏和范围边界 |
+| [necrodancer-mcp.md](skills/necrodancer-modding/references/necrodancer-mcp.md) | 可选的本地单人桥接：六个家族共 79 个 `nd_*` 工具、安全循环、护栏、卸载与范围边界 |
 | [preflight.md](skills/necrodancer-modding/references/preflight.md) | settings/组件静态检查、证据等级、「验证过」到底指什么 |
 | [troubleshooting.md](skills/necrodancer-modding/references/troubleshooting.md) | 报错分诊、踩坑清单、代码审查清单和验证流程 |
 
@@ -151,6 +169,7 @@ skills/necrodancer-modding/  真正的 SKILL —— 只复制/安装这个目录
 | `tail_log.py` | 读取/跟踪正确的 NecroDancer.log 相关行 |
 | `preflight_mod.py` | 启动游戏前的 settings/组件静态自检 |
 | `enable_diagnostic.py` | 检查可用的启用状态存储，并检查日志里是否存在挂载记录 |
+| `uninstall_skill.py` | 预览并移除这份手动安装的 Skill 目录（CLI 安装用 `npx skills remove necrodancer-modding -y`） |
 | `topic_audit.py` | 校验 56 个主题的结构与元数据 |
 | `sectiontext.py` | `docs.py` 与 `wiki.py` 共用的分节解析器 |
 | `build_signatures.py`、`pack_dump.py`、`fetch_docs.py`、`fetch_wiki.py` | 用来生成离线快照的构建/抓取辅助工具 |
@@ -178,7 +197,7 @@ Wiki 是带日期的、经官方认证的第一手机制、剧情和术语来源
 
 仓库不包含引擎二进制。dump 是 Lua 脚本和游戏数据，不是原生运行时。`version`、组件效果、事件顺序都必须根据所引用的页面或源码核对。不确定的地方会明说。
 
-**可选的实机桥接。** [references/necrodancer-mcp.md](skills/necrodancer-modding/references/necrodancer-mcp.md) 记录了 **NecroMCP**：51 个 `nd_*` 工具（13 个核心运行控制、27 个 API 家族工具、9 个只读诊断和 2 个带门控的 DebugCommand 工具），包含动态 radius 视图、include 裁剪与 11 个具名动作 token。原有核心与诊断都在本地单人实机中调用过（诊断经过两轮实测→修复）；视图、动作和 DebugCommand 新能力也在 2026-12-19 实机测试，期间修复过一次内置命令列表；27 个 API 家族工具只有源码/单测检查。Profiler 和回放只观察到未激活状态。它仍是可选的本地单人配套，需要手动从大厅开始并显式放开 Storage 白名单。只装这个 Skill 也完全能用。
+**可选的实机桥接。** [references/necrodancer-mcp.md](skills/necrodancer-modding/references/necrodancer-mcp.md) 记录了 **NecroMCP v1.0.1**：79 个 `nd_*` 工具（13 个核心运行控制、27 个 API 家族、9 个只读诊断、2 个带门控 DebugCommand、21 个 schema/世界/菜单/原声带/Lua 和 7 个场景/重载/事件追踪工具）、动态 radius 与 include 裁剪视图、11 个具名动作 token 加 `action_id`、`nd_menu_action` 与 ⚠ `nd_run_lua`，以及清理它的 mod/mailbox 和本 Skill 的卸载 helper。79 个工具都有源码/契约覆盖；v0.4–v0.7 的新增项在暂停的本地单人局中实机测试并经过修复；27 个 API 家族工具仍只有源码/单元/合成检查，激活中的 profiler/replay 分支仍未被观察。它仍是可选的本地单人配套，需要手动从大厅开始，并有 15 个模块的运行白名单前提；只装这个 Skill 也完全能用。
 
 ## 参与贡献与反馈
 
